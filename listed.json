@@ -4724,21 +4724,6 @@
   "subscriptionX": 1.33,
   "symbol": "STRIDERS"
  },
- "sudeep-pharma-ipo": {
-  "category": "Mainboard",
-  "gmp": 121,
-  "gmpPercent": 20.4,
-  "ipoName": "Sudeep Pharma",
-  "issuePrice": 593,
-  "issueSizeCr": 895,
-  "lastTradedPrice": 1178.3,
-  "listingDate": "2025-11-28",
-  "listingDayClosePrice": 774.15,
-  "listingGainPercent": 23.1,
-  "listingPrice": 730,
-  "subscriptionX": 93.71,
-  "symbol": "SUDEEPPHRM, 544619"
- },
  "sumax-engineering-ipo": {
   "category": "SME",
   "gmp": 22,
