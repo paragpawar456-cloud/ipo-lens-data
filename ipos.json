@@ -2,7 +2,7 @@
  "version": 1,
  "source": "InvestorGain via Apify",
  "sourceUrl": "https://www.investorgain.com",
- "updatedAt": "2026-11-29T03:44:47+05:30",
+ "updatedAt": "2026-11-30T03:45:08+05:30",
  "ipos": [
   {
    "id": "integris-medtech-ipo",
@@ -13,10 +13,10 @@
    "datesTba": false,
    "logo": null,
    "webUrl": "https://www.investorgain.com/gmp/integris-medtech-ipo/2029/",
-   "openDate": null,
-   "closeDate": null,
-   "allotmentDate": null,
-   "listingDate": null,
+   "openDate": "2026-12-04",
+   "closeDate": "2026-12-08",
+   "allotmentDate": "2026-12-09",
+   "listingDate": "2026-12-11",
    "priceMin": null,
    "priceMax": null,
    "lotSize": null,
@@ -28,7 +28,7 @@
    "gmp": {
     "price": 0.0,
     "percent": 0.0,
-    "updatedAt": "28-Nov 5:55"
+    "updatedAt": "29-Nov 5:55"
    },
    "gmpHistory": [
     {
@@ -66,6 +66,10 @@
     {
      "date": "2026-11-29",
      "gmp": 0.0
+    },
+    {
+     "date": "2026-11-30",
+     "gmp": 0.0
     }
    ],
    "about": null,
@@ -93,9 +97,9 @@
    "currentPrice": null,
    "pe": 11.9,
    "gmp": {
-    "price": 5.0,
-    "percent": 5.56,
-    "updatedAt": "28-Nov 23:37"
+    "price": 3.0,
+    "percent": 3.33,
+    "updatedAt": "29-Nov 23:37"
    },
    "gmpHistory": [
     {
@@ -105,6 +109,10 @@
     {
      "date": "2026-11-29",
      "gmp": 5.0
+    },
+    {
+     "date": "2026-11-30",
+     "gmp": 3.0
     }
    ],
    "about": null,
@@ -134,7 +142,7 @@
    "gmp": {
     "price": 1.5,
     "percent": 1.35,
-    "updatedAt": "28-Nov 23:37"
+    "updatedAt": "29-Nov 23:37"
    },
    "gmpHistory": [
     {
@@ -147,6 +155,10 @@
     },
     {
      "date": "2026-11-29",
+     "gmp": 1.5
+    },
+    {
+     "date": "2026-11-30",
      "gmp": 1.5
     }
    ],
@@ -177,7 +189,7 @@
    "gmp": {
     "price": 19.0,
     "percent": 29.23,
-    "updatedAt": "28-Nov 23:37"
+    "updatedAt": "29-Nov 23:37"
    },
    "gmpHistory": [
     {
@@ -215,6 +227,10 @@
     {
      "date": "2026-11-29",
      "gmp": 19.0
+    },
+    {
+     "date": "2026-11-30",
+     "gmp": 19.0
     }
    ],
    "about": null,
@@ -244,7 +260,7 @@
    "gmp": {
     "price": 30.0,
     "percent": 17.44,
-    "updatedAt": "28-Nov 23:37"
+    "updatedAt": "29-Nov 23:37"
    },
    "gmpHistory": [
     {
@@ -269,6 +285,10 @@
     },
     {
      "date": "2026-11-29",
+     "gmp": 30.0
+    },
+    {
+     "date": "2026-11-30",
      "gmp": 30.0
     }
    ],
@@ -299,7 +319,7 @@
    "gmp": {
     "price": 24.0,
     "percent": 13.33,
-    "updatedAt": "28-Nov 23:37"
+    "updatedAt": "29-Nov 23:37"
    },
    "gmpHistory": [
     {
@@ -324,6 +344,10 @@
     },
     {
      "date": "2026-11-29",
+     "gmp": 24.0
+    },
+    {
+     "date": "2026-11-30",
      "gmp": 24.0
     }
    ],
@@ -352,9 +376,9 @@
    "currentPrice": null,
    "pe": 15.59,
    "gmp": {
-    "price": 3.0,
-    "percent": 3.03,
-    "updatedAt": "28-Nov 23:37"
+    "price": 1.0,
+    "percent": 1.01,
+    "updatedAt": "29-Nov 23:37"
    },
    "gmpHistory": [
     {
@@ -376,6 +400,10 @@
     {
      "date": "2026-11-29",
      "gmp": 3.0
+    },
+    {
+     "date": "2026-11-30",
+     "gmp": 1.0
     }
    ],
    "about": null,
@@ -405,7 +433,7 @@
    "gmp": {
     "price": 3.5,
     "percent": 1.83,
-    "updatedAt": "28-Nov 23:37"
+    "updatedAt": "29-Nov 23:37"
    },
    "gmpHistory": [
     {
@@ -447,6 +475,10 @@
     {
      "date": "2026-11-29",
      "gmp": 3.5
+    },
+    {
+     "date": "2026-11-30",
+     "gmp": 3.5
     }
    ],
    "about": null,
@@ -476,7 +508,7 @@
    "gmp": {
     "price": 1.0,
     "percent": 0.7,
-    "updatedAt": "28-Nov 23:37"
+    "updatedAt": "29-Nov 23:37"
    },
    "gmpHistory": [
     {
@@ -517,6 +549,10 @@
     },
     {
      "date": "2026-11-29",
+     "gmp": 1.0
+    },
+    {
+     "date": "2026-11-30",
      "gmp": 1.0
     }
    ],
@@ -613,6 +649,10 @@
     {
      "date": "2026-11-29",
      "gmp": 23.0
+    },
+    {
+     "date": "2026-11-30",
+     "gmp": 23.0
     }
    ],
    "about": null,
@@ -703,6 +743,10 @@
     },
     {
      "date": "2026-11-29",
+     "gmp": 0.7
+    },
+    {
+     "date": "2026-11-30",
      "gmp": 0.7
     }
    ],
@@ -812,6 +856,10 @@
     },
     {
      "date": "2026-11-29",
+     "gmp": 17.0
+    },
+    {
+     "date": "2026-11-30",
      "gmp": 17.0
     }
    ],
@@ -936,6 +984,10 @@
     {
      "date": "2026-11-29",
      "gmp": 0.0
+    },
+    {
+     "date": "2026-11-30",
+     "gmp": 0.0
     }
    ],
    "about": null,
@@ -1058,6 +1110,10 @@
     },
     {
      "date": "2026-11-29",
+     "gmp": 1.0
+    },
+    {
+     "date": "2026-11-30",
      "gmp": 1.0
     }
    ],
@@ -1182,6 +1238,10 @@
     {
      "date": "2026-11-29",
      "gmp": 0.0
+    },
+    {
+     "date": "2026-11-30",
+     "gmp": 0.0
     }
    ],
    "about": null,
@@ -1304,6 +1364,10 @@
     },
     {
      "date": "2026-11-29",
+     "gmp": 105.0
+    },
+    {
+     "date": "2026-11-30",
      "gmp": 105.0
     }
    ],
@@ -1428,6 +1492,10 @@
     {
      "date": "2026-11-29",
      "gmp": 8.0
+    },
+    {
+     "date": "2026-11-30",
+     "gmp": 8.0
     }
    ],
    "about": null,
@@ -1550,6 +1618,10 @@
     },
     {
      "date": "2026-11-29",
+     "gmp": 27.0
+    },
+    {
+     "date": "2026-11-30",
      "gmp": 27.0
     }
    ],
@@ -1674,6 +1746,10 @@
     {
      "date": "2026-11-29",
      "gmp": 8.0
+    },
+    {
+     "date": "2026-11-30",
+     "gmp": 8.0
     }
    ],
    "about": null,
@@ -1796,6 +1872,10 @@
     },
     {
      "date": "2026-11-29",
+     "gmp": 11.0
+    },
+    {
+     "date": "2026-11-30",
      "gmp": 11.0
     }
    ],
@@ -1920,6 +2000,10 @@
     {
      "date": "2026-11-29",
      "gmp": 4.0
+    },
+    {
+     "date": "2026-11-30",
+     "gmp": 4.0
     }
    ],
    "about": null,
@@ -2042,6 +2126,10 @@
     },
     {
      "date": "2026-11-29",
+     "gmp": 1.0
+    },
+    {
+     "date": "2026-11-30",
      "gmp": 1.0
     }
    ],
@@ -2166,6 +2254,10 @@
     {
      "date": "2026-11-29",
      "gmp": 0.0
+    },
+    {
+     "date": "2026-11-30",
+     "gmp": 0.0
     }
    ],
    "about": null,
@@ -2289,6 +2381,10 @@
     {
      "date": "2026-11-29",
      "gmp": 15.5
+    },
+    {
+     "date": "2026-11-30",
+     "gmp": 15.5
     }
    ],
    "about": null,
@@ -2411,6 +2507,10 @@
     },
     {
      "date": "2026-11-29",
+     "gmp": 69.0
+    },
+    {
+     "date": "2026-11-30",
      "gmp": 69.0
     }
    ],
