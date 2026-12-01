@@ -405,6 +405,10 @@
   "checked": "2026-11-08",
   "none": true
  },
+ "encube-ethicals-ipo": {
+  "checked": "2026-12-01",
+  "none": true
+ },
  "ens-enterprises-ipo": {
   "checked": "2026-11-07",
   "none": true
@@ -1306,6 +1310,10 @@
   "checked": "2026-11-07",
   "none": true
  },
+ "shree-balajee-tapes-packaging-ipo": {
+  "checked": "2026-12-01",
+  "none": true
+ },
  "shree-balaji-mala-ipo": {
   "checked": "2026-11-07",
   "none": true
@@ -1328,6 +1336,10 @@
  },
  "shreeji-global-fmcg-ipo": {
   "checked": "2026-11-08",
+  "none": true
+ },
+ "shreyas-fabtech-ipo": {
+  "checked": "2026-12-01",
   "none": true
  },
  "shri-kanha-stainless-ipo": {
@@ -1482,12 +1494,20 @@
   "checked": "2026-11-07",
   "none": true
  },
+ "tmc-transformers-india-ipo": {
+  "checked": "2026-12-01",
+  "none": true
+ },
  "tna-solutions-ipo": {
   "checked": "2026-11-07",
   "none": true
  },
  "tonbo-imaging-india-ipo": {
   "checked": "2026-11-07",
+  "none": true
+ },
+ "travelstack-tech-ipo": {
+  "checked": "2026-12-01",
   "none": true
  },
  "turtlemint-fintech-solutions-ipo": {
