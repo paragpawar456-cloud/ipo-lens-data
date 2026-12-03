@@ -2,8 +2,148 @@
  "version": 1,
  "source": "InvestorGain via Apify",
  "sourceUrl": "https://www.investorgain.com",
- "updatedAt": "2026-12-02T18:44:48+05:30",
+ "updatedAt": "2026-12-03T22:58:46+05:30",
  "ipos": [
+  {
+   "id": "incred-holdings-ipo",
+   "name": "InCred Holdings",
+   "symbol": "INCRED",
+   "type": "MAINBOARD",
+   "status": "UPCOMING",
+   "datesTba": false,
+   "logo": null,
+   "webUrl": "https://www.investorgain.com/gmp/incred-holdings-ipo/2051/",
+   "openDate": "2026-12-09",
+   "closeDate": "2026-12-11",
+   "allotmentDate": "2026-12-14",
+   "listingDate": "2026-12-16",
+   "priceMin": null,
+   "priceMax": null,
+   "lotSize": null,
+   "issueSizeCr": null,
+   "subscriptionTotal": null,
+   "listingPrice": null,
+   "currentPrice": null,
+   "pe": null,
+   "gmp": {
+    "price": 0.0,
+    "percent": 0.0,
+    "updatedAt": "3-Dec 5:55"
+   },
+   "gmpHistory": [
+    {
+     "date": "2026-12-03",
+     "gmp": 0.0
+    }
+   ],
+   "about": null,
+   "detailsUrl": "https://www.investorgain.com/ipo/incred-holdings-ipo/2051/"
+  },
+  {
+   "id": "aditya-creative-ornaments-ipo",
+   "name": "Aditya Creative Ornaments",
+   "symbol": "ADITYA",
+   "type": "SME",
+   "status": "UPCOMING",
+   "datesTba": false,
+   "logo": null,
+   "webUrl": "https://www.investorgain.com/gmp/aditya-creative-ornaments-ipo/2391/",
+   "openDate": "2026-12-09",
+   "closeDate": "2026-12-11",
+   "allotmentDate": "2026-12-14",
+   "listingDate": "2026-12-16",
+   "priceMin": null,
+   "priceMax": 106.0,
+   "lotSize": 1200,
+   "issueSizeCr": 55.08,
+   "subscriptionTotal": null,
+   "listingPrice": null,
+   "currentPrice": null,
+   "pe": 10.7,
+   "gmp": {
+    "price": 0.0,
+    "percent": 0.0,
+    "updatedAt": "3-Dec 22:30"
+   },
+   "gmpHistory": [
+    {
+     "date": "2026-12-03",
+     "gmp": 0.0
+    }
+   ],
+   "about": null,
+   "detailsUrl": "https://www.investorgain.com/ipo/aditya-creative-ornaments-ipo/2391/"
+  },
+  {
+   "id": "mother-agri-food-ipo",
+   "name": "Mother Agri Food",
+   "symbol": "MOTHER",
+   "type": "SME",
+   "status": "UPCOMING",
+   "datesTba": false,
+   "logo": null,
+   "webUrl": "https://www.investorgain.com/gmp/mother-agri-food-ipo/2068/",
+   "openDate": "2026-12-08",
+   "closeDate": "2026-12-10",
+   "allotmentDate": "2026-12-11",
+   "listingDate": "2026-12-15",
+   "priceMin": null,
+   "priceMax": 42.0,
+   "lotSize": 3000,
+   "issueSizeCr": 26.57,
+   "subscriptionTotal": null,
+   "listingPrice": null,
+   "currentPrice": null,
+   "pe": 8.7,
+   "gmp": {
+    "price": 0.0,
+    "percent": 0.0,
+    "updatedAt": "3-Dec 22:31"
+   },
+   "gmpHistory": [
+    {
+     "date": "2026-12-03",
+     "gmp": 0.0
+    }
+   ],
+   "about": null,
+   "detailsUrl": "https://www.investorgain.com/ipo/mother-agri-food-ipo/2068/"
+  },
+  {
+   "id": "milestone-gears-ipo",
+   "name": "Milestone Gears",
+   "symbol": "MILESTONE",
+   "type": "MAINBOARD",
+   "status": "UPCOMING",
+   "datesTba": false,
+   "logo": null,
+   "webUrl": "https://www.investorgain.com/gmp/milestone-gears-ipo/2053/",
+   "openDate": "2026-12-08",
+   "closeDate": "2026-12-10",
+   "allotmentDate": "2026-12-11",
+   "listingDate": "2026-12-15",
+   "priceMin": null,
+   "priceMax": 222.0,
+   "lotSize": 67,
+   "issueSizeCr": 975.0,
+   "subscriptionTotal": null,
+   "listingPrice": null,
+   "currentPrice": null,
+   "pe": 59.68,
+   "gmp": {
+    "price": 20.0,
+    "percent": 9.01,
+    "updatedAt": "3-Dec 22:37"
+   },
+   "gmpHistory": [
+    {
+     "date": "2026-12-03",
+     "gmp": 20.0
+    }
+   ],
+   "about": null,
+   "detailsUrl": "https://www.investorgain.com/ipo/milestone-gears-ipo/2053/"
+  },
   {
    "id": "mehta-hitech-ipo",
    "name": "Mehta Hitech",
@@ -18,22 +158,26 @@
    "allotmentDate": "2026-12-11",
    "listingDate": "2026-12-15",
    "priceMin": null,
-   "priceMax": null,
-   "lotSize": null,
-   "issueSizeCr": null,
+   "priceMax": 240.0,
+   "lotSize": 60,
+   "issueSizeCr": 153.5,
    "subscriptionTotal": null,
    "listingPrice": null,
    "currentPrice": null,
-   "pe": null,
+   "pe": 35.4,
    "gmp": {
-    "price": 0.0,
-    "percent": null,
-    "updatedAt": "2-Dec 15:10"
+    "price": 28.0,
+    "percent": 11.67,
+    "updatedAt": "3-Dec 22:37"
    },
    "gmpHistory": [
     {
      "date": "2026-12-02",
      "gmp": 0.0
+    },
+    {
+     "date": "2026-12-03",
+     "gmp": 28.0
     }
    ],
    "about": null,
@@ -63,11 +207,15 @@
    "gmp": {
     "price": 0.0,
     "percent": 0.0,
-    "updatedAt": "2-Dec 18:00"
+    "updatedAt": "3-Dec 22:28"
    },
    "gmpHistory": [
     {
      "date": "2026-12-02",
+     "gmp": 0.0
+    },
+    {
+     "date": "2026-12-03",
      "gmp": 0.0
     }
    ],
@@ -98,7 +246,7 @@
    "gmp": {
     "price": 3.0,
     "percent": 4.29,
-    "updatedAt": "2-Dec 18:02"
+    "updatedAt": "3-Dec 22:37"
    },
    "gmpHistory": [
     {
@@ -107,6 +255,10 @@
     },
     {
      "date": "2026-12-02",
+     "gmp": 3.0
+    },
+    {
+     "date": "2026-12-03",
      "gmp": 3.0
     }
    ],
@@ -135,14 +287,18 @@
    "currentPrice": null,
    "pe": null,
    "gmp": {
-    "price": 0.0,
-    "percent": 0.0,
-    "updatedAt": "2-Dec 17:56"
+    "price": 19.0,
+    "percent": 12.5,
+    "updatedAt": "3-Dec 22:37"
    },
    "gmpHistory": [
     {
      "date": "2026-12-02",
      "gmp": 0.0
+    },
+    {
+     "date": "2026-12-03",
+     "gmp": 19.0
     }
    ],
    "about": null,
@@ -168,16 +324,20 @@
    "subscriptionTotal": null,
    "listingPrice": null,
    "currentPrice": null,
-   "pe": 2.54,
+   "pe": 9.87,
    "gmp": {
-    "price": 0.0,
-    "percent": 0.0,
-    "updatedAt": "2-Dec 17:56"
+    "price": 3.0,
+    "percent": 4.55,
+    "updatedAt": "3-Dec 22:37"
    },
    "gmpHistory": [
     {
      "date": "2026-12-02",
      "gmp": 0.0
+    },
+    {
+     "date": "2026-12-03",
+     "gmp": 3.0
     }
    ],
    "about": null,
@@ -205,9 +365,9 @@
    "currentPrice": null,
    "pe": 59.12,
    "gmp": {
-    "price": 0.0,
-    "percent": 0.0,
-    "updatedAt": "2-Dec 17:58"
+    "price": 2.0,
+    "percent": 1.14,
+    "updatedAt": "3-Dec 22:37"
    },
    "gmpHistory": [
     {
@@ -217,6 +377,10 @@
     {
      "date": "2026-12-02",
      "gmp": 0.0
+    },
+    {
+     "date": "2026-12-03",
+     "gmp": 2.0
     }
    ],
    "about": null,
@@ -244,9 +408,9 @@
    "currentPrice": null,
    "pe": 47.52,
    "gmp": {
-    "price": 37.0,
-    "percent": 5.76,
-    "updatedAt": "2-Dec 18:02"
+    "price": 35.0,
+    "percent": 5.45,
+    "updatedAt": "3-Dec 22:37"
    },
    "gmpHistory": [
     {
@@ -256,6 +420,10 @@
     {
      "date": "2026-12-02",
      "gmp": 37.0
+    },
+    {
+     "date": "2026-12-03",
+     "gmp": 35.0
     }
    ],
    "about": null,
@@ -281,11 +449,11 @@
    "subscriptionTotal": null,
    "listingPrice": null,
    "currentPrice": null,
-   "pe": 35.51,
+   "pe": 16.4,
    "gmp": {
     "price": 0.0,
     "percent": 0.0,
-    "updatedAt": "2-Dec 17:57"
+    "updatedAt": "3-Dec 22:34"
    },
    "gmpHistory": [
     {
@@ -294,6 +462,10 @@
     },
     {
      "date": "2026-12-02",
+     "gmp": 0.0
+    },
+    {
+     "date": "2026-12-03",
      "gmp": 0.0
     }
    ],
@@ -322,9 +494,9 @@
    "currentPrice": null,
    "pe": 17.57,
    "gmp": {
-    "price": 15.0,
-    "percent": 3.17,
-    "updatedAt": "2-Dec 18:02"
+    "price": 26.0,
+    "percent": 5.5,
+    "updatedAt": "3-Dec 22:37"
    },
    "gmpHistory": [
     {
@@ -374,6 +546,10 @@
     {
      "date": "2026-12-02",
      "gmp": 15.0
+    },
+    {
+     "date": "2026-12-03",
+     "gmp": 26.0
     }
    ],
    "about": null,
@@ -805,7 +981,7 @@
    "name": "Foodlink F&B Holdings",
    "symbol": "FOODLINK",
    "type": "MAINBOARD",
-   "status": "CLOSED",
+   "status": "LISTED",
    "datesTba": false,
    "logo": null,
    "webUrl": "https://www.investorgain.com/gmp/foodlink-fb-ipo/1810/",
@@ -818,8 +994,8 @@
    "lotSize": 78,
    "issueSizeCr": 360.76,
    "subscriptionTotal": 3.1,
-   "listingPrice": null,
-   "currentPrice": null,
+   "listingPrice": 192.0,
+   "currentPrice": 191.68,
    "pe": 34.29,
    "gmp": {
     "price": 1.0,
@@ -902,7 +1078,7 @@
    "issueSizeCr": 93.66,
    "subscriptionTotal": 1.69,
    "listingPrice": 141.0,
-   "currentPrice": null,
+   "currentPrice": 127.3,
    "pe": 15.01,
    "gmp": {
     "price": 1.0,
@@ -985,7 +1161,7 @@
    "issueSizeCr": 120.1,
    "subscriptionTotal": 150.48,
    "listingPrice": 243.0,
-   "currentPrice": 237.2,
+   "currentPrice": 240.05,
    "pe": 9.61,
    "gmp": {
     "price": 23.0,
@@ -1092,7 +1268,7 @@
    "issueSizeCr": 8981.12,
    "subscriptionTotal": 1.52,
    "listingPrice": 134.0,
-   "currentPrice": 133.81,
+   "currentPrice": 138.34,
    "pe": 8.42,
    "gmp": {
     "price": 0.7,
@@ -1205,7 +1381,7 @@
    "issueSizeCr": 455.72,
    "subscriptionTotal": 17.68,
    "listingPrice": 278.0,
-   "currentPrice": 251.74,
+   "currentPrice": 250.72,
    "pe": 28.19,
    "gmp": {
     "price": 17.0,
@@ -1316,7 +1492,7 @@
    "issueSizeCr": 22.98,
    "subscriptionTotal": 12.79,
    "listingPrice": 52.8,
-   "currentPrice": 32.48,
+   "currentPrice": 30.71,
    "pe": 13.52,
    "gmp": {
     "price": 0.0,
@@ -15749,41 +15925,6 @@
    ],
    "about": null,
    "detailsUrl": "https://www.google.com/search?q=K+K+Silk+Mills+IPO+company+profile"
-  },
-  {
-   "id": "ssmd-agrotech-india-ipo",
-   "name": "SSMD Agrotech India",
-   "symbol": "SSMD",
-   "type": "SME",
-   "status": "LISTED",
-   "datesTba": false,
-   "logo": null,
-   "webUrl": null,
-   "openDate": null,
-   "closeDate": null,
-   "allotmentDate": null,
-   "listingDate": "2025-12-02",
-   "priceMin": null,
-   "priceMax": 121.0,
-   "lotSize": null,
-   "issueSizeCr": 34.09,
-   "subscriptionTotal": 1.62,
-   "listingPrice": 73.0,
-   "currentPrice": 62.09,
-   "pe": null,
-   "gmp": {
-    "price": 0.0,
-    "percent": 0.0,
-    "updatedAt": null
-   },
-   "gmpHistory": [
-    {
-     "date": "2025-12-01",
-     "gmp": 0.0
-    }
-   ],
-   "about": null,
-   "detailsUrl": "https://www.google.com/search?q=SSMD+Agrotech+India+IPO+company+profile"
   }
  ]
 }
