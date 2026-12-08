@@ -1,4 +1,19 @@
 {
+ "a-j-packaging-ipo": {
+  "category": "SME",
+  "gmp": 13,
+  "gmpPercent": 7.22,
+  "ipoName": "A J Packaging",
+  "issuePrice": 180,
+  "issueSizeCr": 54,
+  "lastTradedPrice": null,
+  "listingDate": "2026-12-08",
+  "listingDayClosePrice": null,
+  "listingGainPercent": 11.11,
+  "listingPrice": 200,
+  "subscriptionX": 28.56,
+  "symbol": "AJPACK"
+ },
  "a-one-steels-ipo": {
   "category": "Mainboard",
   "gmp": 46,
@@ -238,6 +253,21 @@
   "listingPrice": 140,
   "subscriptionX": 104.26,
   "symbol": "AEQUS, 544634"
+ },
+ "airpro-technology-ipo": {
+  "category": "SME",
+  "gmp": 0,
+  "gmpPercent": 0,
+  "ipoName": "Airpro Technology",
+  "issuePrice": 99,
+  "issueSizeCr": 35.64,
+  "lastTradedPrice": 98.5,
+  "listingDate": "2026-12-04",
+  "listingDayClosePrice": 100.2,
+  "listingGainPercent": 0.91,
+  "listingPrice": 99.9,
+  "subscriptionX": 1.8,
+  "symbol": "AIRPRO"
  },
  "ajwa-projects-ipo": {
   "category": "SME",
@@ -1469,21 +1499,6 @@
   "subscriptionX": 294.22,
   "symbol": "544979"
  },
- "exato-technologies-ipo": {
-  "category": "SME",
-  "gmp": 177,
-  "gmpPercent": 126.43,
-  "ipoName": "Exato Technologies",
-  "issuePrice": 140,
-  "issueSizeCr": 37.45,
-  "lastTradedPrice": 582.6,
-  "listingDate": "2025-12-05",
-  "listingDayClosePrice": 279.3,
-  "listingGainPercent": 90,
-  "listingPrice": 266,
-  "subscriptionX": 947.21,
-  "symbol": "544626"
- },
  "exim-routes-ipo": {
   "category": "SME",
   "gmp": 32,
@@ -1566,7 +1581,7 @@
   "ipoName": "Foodlink F&B Holdings",
   "issuePrice": 191,
   "issueSizeCr": 360.76,
-  "lastTradedPrice": 191.68,
+  "lastTradedPrice": 191.12,
   "listingDate": "2026-12-03",
   "listingDayClosePrice": 191.68,
   "listingGainPercent": 0.52,
@@ -2309,21 +2324,6 @@
   "subscriptionX": 8.38,
   "symbol": "JNPR, 544853"
  },
- "k-k-silk-mills-ipo": {
-  "category": "SME",
-  "gmp": 0,
-  "gmpPercent": 0,
-  "ipoName": "K K Silk Mills",
-  "issuePrice": 38,
-  "issueSizeCr": 28.5,
-  "lastTradedPrice": 9.97,
-  "listingDate": "2025-12-03",
-  "listingDayClosePrice": 30.4,
-  "listingGainPercent": -15.79,
-  "listingPrice": 32,
-  "subscriptionX": 5.66,
-  "symbol": "544624"
- },
  "k-v-toys-india-ipo": {
   "category": "SME",
   "gmp": 129,
@@ -2639,21 +2639,6 @@
   "subscriptionX": 5.08,
   "symbol": "544946"
  },
- "logiciel-solutions-ipo": {
-  "category": "SME",
-  "gmp": 0,
-  "gmpPercent": 0,
-  "ipoName": "Logiciel Solutions",
-  "issuePrice": 193,
-  "issueSizeCr": 39.9,
-  "lastTradedPrice": 25,
-  "listingDate": "2025-12-05",
-  "listingDayClosePrice": 146.7,
-  "listingGainPercent": -20,
-  "listingPrice": 154.4,
-  "subscriptionX": 2.04,
-  "symbol": "544625"
- },
  "lohia-corp-ipo": {
   "category": "Mainboard",
   "gmp": 17,
@@ -2736,7 +2721,7 @@
   "ipoName": "Mahanadi Coalfields",
   "issuePrice": 136,
   "issueSizeCr": 8981.12,
-  "lastTradedPrice": 138.34,
+  "lastTradedPrice": 136.04,
   "listingDate": "2026-11-27",
   "listingDayClosePrice": 132.6,
   "listingGainPercent": -1.47,
@@ -2848,6 +2833,21 @@
   "listingPrice": 120,
   "subscriptionX": 17.94,
   "symbol": "MARUSHIKA"
+ },
+ "matangi-rubber-ipo": {
+  "category": "Mainboard",
+  "gmp": 13,
+  "gmpPercent": 7.56,
+  "ipoName": "Matangi Rubber",
+  "issuePrice": 172,
+  "issueSizeCr": 125.16,
+  "lastTradedPrice": null,
+  "listingDate": "2026-12-08",
+  "listingDayClosePrice": null,
+  "listingGainPercent": 0,
+  "listingPrice": 172,
+  "subscriptionX": 218.26,
+  "symbol": "MATANGI, 545038"
  },
  "maxwell-engineering-solutions-ipo": {
   "category": "SME",
@@ -3058,21 +3058,6 @@
   "listingPrice": 137,
   "subscriptionX": 1.59,
   "symbol": "544883"
- },
- "mother-nutri-foods-ipo": {
-  "category": "SME",
-  "gmp": 0,
-  "gmpPercent": 0,
-  "ipoName": "Mother Nutri Foods",
-  "issuePrice": 117,
-  "issueSizeCr": 39.59,
-  "lastTradedPrice": 159.35,
-  "listingDate": "2025-12-03",
-  "listingDayClosePrice": 124.3,
-  "listingGainPercent": 1.2,
-  "listingPrice": 118.4,
-  "subscriptionX": 15.92,
-  "symbol": "544623"
  },
  "msafe-equipments-ipo": {
   "category": "SME",
@@ -3703,21 +3688,6 @@
   "listingPrice": 535,
   "subscriptionX": 1.36,
   "symbol": "PERNIASPOP, 544901"
- },
- "purple-wave-ipo": {
-  "category": "SME",
-  "gmp": 0,
-  "gmpPercent": 0,
-  "ipoName": "Purple Wave Infocom",
-  "issuePrice": 126,
-  "issueSizeCr": 31.45,
-  "lastTradedPrice": 546.6,
-  "listingDate": "2025-12-05",
-  "listingDayClosePrice": 130.5,
-  "listingGainPercent": 4.76,
-  "listingPrice": 132,
-  "subscriptionX": 6.88,
-  "symbol": "544627"
  },
  "q-line-biotec-ipo": {
   "category": "SME",
@@ -4371,7 +4341,7 @@
   "ipoName": "Shree Siddhivinayak Greentech Industries",
   "issuePrice": 142,
   "issueSizeCr": 93.66,
-  "lastTradedPrice": 127.3,
+  "lastTradedPrice": 114.95,
   "listingDate": "2026-12-02",
   "listingDayClosePrice": 133.95,
   "listingGainPercent": -0.7,

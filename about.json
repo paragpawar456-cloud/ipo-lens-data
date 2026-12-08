@@ -167,6 +167,11 @@
   "checked": "2026-11-07",
   "none": true
  },
+ "atomberg-technologies-ipo": {
+  "source": "Wikipedia",
+  "summary": "Atomberg Technologies Limited is an Indian manufacturer of home appliances headquartered in Mumbai, Maharashtra. Founded in 2012 by Manoj Kumar Meena, with Sibabrata Das later joining in 2013, the company began selling ceiling fans built around a brushless DC electric motor (BLDC) in 2015 and later expanded into mixer grinders, smart locks and water purifiers.",
+  "url": "https://en.wikipedia.org/wiki/Atomberg"
+ },
  "augmont-enterprises-ipo": {
   "checked": "2026-11-07",
   "none": true
@@ -538,6 +543,10 @@
   "checked": "2026-11-07",
   "none": true
  },
+ "govindah-nutrition-ipo": {
+  "checked": "2026-12-08",
+  "none": true
+ },
  "gre-renew-enertech-ipo": {
   "checked": "2026-11-07",
   "none": true
@@ -768,6 +777,10 @@
  },
  "kwick-forensic-solutions-ipo": {
   "checked": "2026-11-07",
+  "none": true
+ },
+ "lalbaba-engineering-ipo": {
+  "checked": "2026-12-08",
   "none": true
  },
  "lalithaa-jewellery-mart-ipo": {
@@ -1059,6 +1072,10 @@
  },
  "orient-cables-ipo": {
   "checked": "2026-11-07",
+  "none": true
+ },
+ "oyo-ipo": {
+  "checked": "2026-12-08",
   "none": true
  },
  "pajson-agro-india-ipo": {
@@ -1410,6 +1427,14 @@
   "checked": "2026-11-07",
   "none": true
  },
+ "sobo-films-holdings-ipo": {
+  "checked": "2026-12-08",
+  "none": true
+ },
+ "social-worth-technologies-ipo": {
+  "checked": "2026-12-08",
+  "none": true
+ },
  "sollfege-smart-electronics-ipo": {
   "checked": "2026-11-07",
   "none": true
@@ -1596,6 +1621,10 @@
  },
  "vegorama-punjabi-angithi-ipo": {
   "checked": "2026-11-07",
+  "none": true
+ },
+ "veritas-finance-ipo": {
+  "checked": "2026-12-08",
   "none": true
  },
  "victory-electric-vehicles-ipo": {
