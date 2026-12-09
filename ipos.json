@@ -2,8 +2,47 @@
  "version": 1,
  "source": "InvestorGain via Apify",
  "sourceUrl": "https://www.investorgain.com",
- "updatedAt": "2026-12-08T10:06:59+05:30",
+ "updatedAt": "2026-12-09T06:56:36+05:30",
  "ipos": [
+  {
+   "id": "svatantra-microfin-ipo",
+   "name": "Svatantra Microfin",
+   "symbol": "SVATANTRA",
+   "type": "MAINBOARD",
+   "status": "UPCOMING",
+   "datesTba": false,
+   "logo": null,
+   "webUrl": "https://www.investorgain.com/gmp/svatantra-microfin-ipo/2374/",
+   "openDate": null,
+   "closeDate": null,
+   "allotmentDate": null,
+   "listingDate": null,
+   "priceMin": null,
+   "priceMax": null,
+   "lotSize": null,
+   "issueSizeCr": 3000.0,
+   "subscriptionTotal": null,
+   "listingPrice": null,
+   "currentPrice": null,
+   "pe": null,
+   "gmp": {
+    "price": 0.0,
+    "percent": 0.0,
+    "updatedAt": "9-Dec 5:55"
+   },
+   "gmpHistory": [
+    {
+     "date": "2026-12-09",
+     "gmp": 0.0
+    }
+   ],
+   "about": {
+    "summary": "Svatantra Microfin Limited (Svatantra) is an Indian non-banking financial company–microfinance institution (NBFC-MFI) that lends to borrowers in rural and semi-urban areas of India. Most lending is organised through joint liability groups (JLGs), in which small groups of borrowers are jointly responsible for repayment.\nThe company received an NBFC-MFI licence from the Reserve Bank of India in 2013 and has grown in part through acquisition, including Micro Housing Finance Corporation in 2018 and Chaitanya India Fin Credit in 2023, the latter formally merged into Svatantra in 2026. According to a CRISIL report, the combined company was the second-largest NBFC-MFI in India by gross portfolio, with assets under management of approximately ₹23,817.8 crore as of March 2026, including its housing-finance subsidiary.\nSvatantra Microfin filed for an initial public offering in 2026 seeking to raise up to ₹3,000 crore.",
+    "source": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Svatantra_Microfin"
+   },
+   "detailsUrl": "https://www.investorgain.com/ipo/svatantra-microfin-ipo/2374/"
+  },
   {
    "id": "oyo-ipo",
    "name": "OYO",
@@ -26,14 +65,18 @@
    "currentPrice": null,
    "pe": 19.7,
    "gmp": {
-    "price": 0.65,
-    "percent": 5.0,
-    "updatedAt": "8-Dec 9:53"
+    "price": 0.3,
+    "percent": 2.31,
+    "updatedAt": "9-Dec 6:32"
    },
    "gmpHistory": [
     {
      "date": "2026-12-08",
      "gmp": 0.65
+    },
+    {
+     "date": "2026-12-09",
+     "gmp": 0.3
     }
    ],
    "about": null,
@@ -60,8 +103,17 @@
    "listingPrice": null,
    "currentPrice": null,
    "pe": 16.39,
-   "gmp": null,
-   "gmpHistory": [],
+   "gmp": {
+    "price": 0.0,
+    "percent": 0.0,
+    "updatedAt": "9-Dec 6:37"
+   },
+   "gmpHistory": [
+    {
+     "date": "2026-12-09",
+     "gmp": 0.0
+    }
+   ],
    "about": null,
    "detailsUrl": "https://www.investorgain.com/ipo/govindah-nutrition-ipo/2002/"
   },
@@ -87,19 +139,23 @@
    "currentPrice": null,
    "pe": -43.94,
    "gmp": {
-    "price": 13.0,
-    "percent": 10.24,
-    "updatedAt": "8-Dec 10:02"
+    "price": 26.5,
+    "percent": 20.87,
+    "updatedAt": "9-Dec 6:37"
    },
    "gmpHistory": [
     {
      "date": "2026-12-08",
      "gmp": 13.0
+    },
+    {
+     "date": "2026-12-09",
+     "gmp": 26.5
     }
    ],
    "about": {
-    "summary": "Atomberg Technologies Limited is an Indian manufacturer of home appliances headquartered in Mumbai, Maharashtra. Founded in 2012 by Manoj Kumar Meena, with Sibabrata Das later joining in 2013, the company began selling ceiling fans built around a brushless DC electric motor (BLDC) in 2015 and later expanded into mixer grinders, smart locks and water purifiers.",
     "source": "Wikipedia",
+    "summary": "Atomberg Technologies Limited is an Indian manufacturer of home appliances headquartered in Mumbai, Maharashtra. Founded in 2012 by Manoj Kumar Meena, with Sibabrata Das later joining in 2013, the company began selling ceiling fans built around a brushless DC electric motor (BLDC) in 2015 and later expanded into mixer grinders, smart locks and water purifiers.",
     "url": "https://en.wikipedia.org/wiki/Atomberg"
    },
    "detailsUrl": "https://www.investorgain.com/ipo/atomberg-technologies-ipo/2381/"
@@ -126,14 +182,18 @@
    "currentPrice": null,
    "pe": 23.49,
    "gmp": {
-    "price": 8.0,
-    "percent": 4.47,
-    "updatedAt": "8-Dec 10:02"
+    "price": 7.0,
+    "percent": 3.91,
+    "updatedAt": "9-Dec 6:37"
    },
    "gmpHistory": [
     {
      "date": "2026-12-08",
      "gmp": 8.0
+    },
+    {
+     "date": "2026-12-09",
+     "gmp": 7.0
     }
    ],
    "about": null,
@@ -161,14 +221,18 @@
    "currentPrice": null,
    "pe": null,
    "gmp": {
-    "price": 29.0,
-    "percent": 6.87,
-    "updatedAt": "8-Dec 10:02"
+    "price": 50.5,
+    "percent": 11.97,
+    "updatedAt": "9-Dec 6:37"
    },
    "gmpHistory": [
     {
      "date": "2026-12-08",
      "gmp": 29.0
+    },
+    {
+     "date": "2026-12-09",
+     "gmp": 50.5
     }
    ],
    "about": null,
@@ -179,7 +243,7 @@
    "name": "Veritas Finance",
    "symbol": "VERITAS",
    "type": "MAINBOARD",
-   "status": "UPCOMING",
+   "status": "OPEN",
    "datesTba": false,
    "logo": null,
    "webUrl": "https://www.investorgain.com/gmp/veritas-finance-ipo/1614/",
@@ -198,11 +262,15 @@
    "gmp": {
     "price": 5.0,
     "percent": 1.42,
-    "updatedAt": "8-Dec 10:02"
+    "updatedAt": "9-Dec 6:37"
    },
    "gmpHistory": [
     {
      "date": "2026-12-08",
+     "gmp": 5.0
+    },
+    {
+     "date": "2026-12-09",
      "gmp": 5.0
     }
    ],
@@ -214,7 +282,7 @@
    "name": "Sobo Films Holdings",
    "symbol": "SOBO",
    "type": "SME",
-   "status": "UPCOMING",
+   "status": "OPEN",
    "datesTba": false,
    "logo": null,
    "webUrl": "https://www.investorgain.com/gmp/sobo-films-holdings-ipo/1976/",
@@ -233,11 +301,15 @@
    "gmp": {
     "price": 0.0,
     "percent": 0.0,
-    "updatedAt": "8-Dec 9:56"
+    "updatedAt": "9-Dec 6:31"
    },
    "gmpHistory": [
     {
      "date": "2026-12-08",
+     "gmp": 0.0
+    },
+    {
+     "date": "2026-12-09",
      "gmp": 0.0
     }
    ],
@@ -249,7 +321,7 @@
    "name": "InCred Holdings",
    "symbol": "INCRED",
    "type": "MAINBOARD",
-   "status": "UPCOMING",
+   "status": "OPEN",
    "datesTba": false,
    "logo": null,
    "webUrl": "https://www.investorgain.com/gmp/incred-holdings-ipo/2051/",
@@ -266,9 +338,9 @@
    "currentPrice": null,
    "pe": 20.97,
    "gmp": {
-    "price": 2.5,
-    "percent": 1.92,
-    "updatedAt": "8-Dec 10:02"
+    "price": 2.0,
+    "percent": 1.54,
+    "updatedAt": "9-Dec 6:37"
    },
    "gmpHistory": [
     {
@@ -278,6 +350,10 @@
     {
      "date": "2026-12-08",
      "gmp": 2.5
+    },
+    {
+     "date": "2026-12-09",
+     "gmp": 2.0
     }
    ],
    "about": null,
@@ -288,7 +364,7 @@
    "name": "Aditya Creative Ornaments",
    "symbol": "ADITYA",
    "type": "SME",
-   "status": "UPCOMING",
+   "status": "OPEN",
    "datesTba": false,
    "logo": null,
    "webUrl": "https://www.investorgain.com/gmp/aditya-creative-ornaments-ipo/2391/",
@@ -307,7 +383,7 @@
    "gmp": {
     "price": 0.0,
     "percent": 0.0,
-    "updatedAt": "8-Dec 9:57"
+    "updatedAt": "9-Dec 6:37"
    },
    "gmpHistory": [
     {
@@ -316,6 +392,10 @@
     },
     {
      "date": "2026-12-08",
+     "gmp": 0.0
+    },
+    {
+     "date": "2026-12-09",
      "gmp": 0.0
     }
    ],
@@ -339,14 +419,14 @@
    "priceMax": 42.0,
    "lotSize": 3000,
    "issueSizeCr": 26.57,
-   "subscriptionTotal": null,
+   "subscriptionTotal": 0.09,
    "listingPrice": null,
    "currentPrice": null,
    "pe": 8.7,
    "gmp": {
     "price": 0.0,
     "percent": 0.0,
-    "updatedAt": "8-Dec 9:58"
+    "updatedAt": "9-Dec 6:34"
    },
    "gmpHistory": [
     {
@@ -355,6 +435,10 @@
     },
     {
      "date": "2026-12-08",
+     "gmp": 0.0
+    },
+    {
+     "date": "2026-12-09",
      "gmp": 0.0
     }
    ],
@@ -378,14 +462,14 @@
    "priceMax": 222.0,
    "lotSize": 67,
    "issueSizeCr": 975.0,
-   "subscriptionTotal": null,
+   "subscriptionTotal": 0.17,
    "listingPrice": null,
    "currentPrice": null,
    "pe": 59.68,
    "gmp": {
     "price": 5.0,
     "percent": 2.25,
-    "updatedAt": "8-Dec 10:02"
+    "updatedAt": "9-Dec 6:37"
    },
    "gmpHistory": [
     {
@@ -394,6 +478,10 @@
     },
     {
      "date": "2026-12-08",
+     "gmp": 5.0
+    },
+    {
+     "date": "2026-12-09",
      "gmp": 5.0
     }
    ],
@@ -417,14 +505,14 @@
    "priceMax": 240.0,
    "lotSize": 60,
    "issueSizeCr": 153.5,
-   "subscriptionTotal": null,
+   "subscriptionTotal": 1.31,
    "listingPrice": null,
    "currentPrice": null,
    "pe": 35.4,
    "gmp": {
-    "price": 28.5,
-    "percent": 11.88,
-    "updatedAt": "8-Dec 10:02"
+    "price": 24.5,
+    "percent": 10.21,
+    "updatedAt": "9-Dec 6:37"
    },
    "gmpHistory": [
     {
@@ -438,6 +526,10 @@
     {
      "date": "2026-12-08",
      "gmp": 28.5
+    },
+    {
+     "date": "2026-12-09",
+     "gmp": 24.5
     }
    ],
    "about": null,
@@ -460,14 +552,14 @@
    "priceMax": 81.0,
    "lotSize": 1600,
    "issueSizeCr": 52.73,
-   "subscriptionTotal": 0.05,
+   "subscriptionTotal": 0.41,
    "listingPrice": null,
    "currentPrice": null,
    "pe": 11.05,
    "gmp": {
-    "price": 15.0,
-    "percent": 18.52,
-    "updatedAt": "8-Dec 10:02"
+    "price": 14.0,
+    "percent": 17.28,
+    "updatedAt": "9-Dec 6:37"
    },
    "gmpHistory": [
     {
@@ -481,6 +573,10 @@
     {
      "date": "2026-12-08",
      "gmp": 15.0
+    },
+    {
+     "date": "2026-12-09",
+     "gmp": 14.0
     }
    ],
    "about": null,
@@ -503,14 +599,14 @@
    "priceMax": 70.0,
    "lotSize": 2000,
    "issueSizeCr": 40.4,
-   "subscriptionTotal": 2.16,
+   "subscriptionTotal": 2.4,
    "listingPrice": null,
    "currentPrice": null,
    "pe": null,
    "gmp": {
     "price": 3.0,
     "percent": 4.29,
-    "updatedAt": "8-Dec 10:02"
+    "updatedAt": "9-Dec 6:37"
    },
    "gmpHistory": [
     {
@@ -527,6 +623,10 @@
     },
     {
      "date": "2026-12-08",
+     "gmp": 3.0
+    },
+    {
+     "date": "2026-12-09",
      "gmp": 3.0
     }
    ],
@@ -550,14 +650,14 @@
    "priceMax": 152.0,
    "lotSize": 98,
    "issueSizeCr": 281.2,
-   "subscriptionTotal": 0.7,
+   "subscriptionTotal": 1.25,
    "listingPrice": null,
    "currentPrice": null,
    "pe": 20.54,
    "gmp": {
-    "price": 7.0,
-    "percent": 4.61,
-    "updatedAt": "8-Dec 10:02"
+    "price": 5.5,
+    "percent": 3.62,
+    "updatedAt": "9-Dec 6:37"
    },
    "gmpHistory": [
     {
@@ -571,6 +671,10 @@
     {
      "date": "2026-12-08",
      "gmp": 7.0
+    },
+    {
+     "date": "2026-12-09",
+     "gmp": 5.5
     }
    ],
    "about": null,
@@ -593,14 +697,14 @@
    "priceMax": 66.0,
    "lotSize": 2000,
    "issueSizeCr": 43.03,
-   "subscriptionTotal": 1.65,
+   "subscriptionTotal": 2.42,
    "listingPrice": null,
    "currentPrice": null,
    "pe": 9.87,
    "gmp": {
-    "price": 0.0,
-    "percent": 0.0,
-    "updatedAt": "8-Dec 10:02"
+    "price": 5.0,
+    "percent": 7.58,
+    "updatedAt": "9-Dec 6:37"
    },
    "gmpHistory": [
     {
@@ -614,6 +718,10 @@
     {
      "date": "2026-12-08",
      "gmp": 0.0
+    },
+    {
+     "date": "2026-12-09",
+     "gmp": 5.0
     }
    ],
    "about": null,
@@ -624,7 +732,7 @@
    "name": "Travelstack Tech",
    "symbol": "TRAVELSTAC",
    "type": "MAINBOARD",
-   "status": "OPEN",
+   "status": "CLOSED",
    "datesTba": false,
    "logo": null,
    "webUrl": "https://www.investorgain.com/gmp/travelstack-tech-ipo/2065/",
@@ -636,14 +744,14 @@
    "priceMax": 175.0,
    "lotSize": 85,
    "issueSizeCr": 662.65,
-   "subscriptionTotal": 0.27,
+   "subscriptionTotal": 0.96,
    "listingPrice": null,
    "currentPrice": null,
    "pe": 59.12,
    "gmp": {
     "price": 0.0,
     "percent": 0.0,
-    "updatedAt": "8-Dec 10:02"
+    "updatedAt": "9-Dec 6:37"
    },
    "gmpHistory": [
     {
@@ -661,6 +769,10 @@
     {
      "date": "2026-12-08",
      "gmp": 0.0
+    },
+    {
+     "date": "2026-12-09",
+     "gmp": 0.0
     }
    ],
    "about": null,
@@ -671,7 +783,7 @@
    "name": "Tmc Transformers (India)",
    "symbol": "TMCTRANSFO",
    "type": "MAINBOARD",
-   "status": "OPEN",
+   "status": "CLOSED",
    "datesTba": false,
    "logo": null,
    "webUrl": "https://www.investorgain.com/gmp/tmc-transformers-india-ipo/2332/",
@@ -683,14 +795,14 @@
    "priceMax": 642.0,
    "lotSize": 23,
    "issueSizeCr": 549.79,
-   "subscriptionTotal": 0.57,
+   "subscriptionTotal": 3.5,
    "listingPrice": null,
    "currentPrice": null,
    "pe": 47.52,
    "gmp": {
-    "price": 14.0,
-    "percent": 2.18,
-    "updatedAt": "8-Dec 10:02"
+    "price": 5.0,
+    "percent": 0.78,
+    "updatedAt": "9-Dec 6:37"
    },
    "gmpHistory": [
     {
@@ -708,6 +820,10 @@
     {
      "date": "2026-12-08",
      "gmp": 14.0
+    },
+    {
+     "date": "2026-12-09",
+     "gmp": 5.0
     }
    ],
    "about": null,
@@ -718,7 +834,7 @@
    "name": "Shree Balajee Tapes & Packaging",
    "symbol": "SHREE",
    "type": "SME",
-   "status": "OPEN",
+   "status": "CLOSED",
    "datesTba": false,
    "logo": null,
    "webUrl": "https://www.investorgain.com/gmp/shree-balajee-tapes-packaging-ipo/2386/",
@@ -730,14 +846,14 @@
    "priceMax": 114.0,
    "lotSize": 1200,
    "issueSizeCr": 16.54,
-   "subscriptionTotal": 0.39,
+   "subscriptionTotal": 2.61,
    "listingPrice": null,
    "currentPrice": null,
    "pe": 16.4,
    "gmp": {
     "price": 0.0,
     "percent": 0.0,
-    "updatedAt": "8-Dec 10:00"
+    "updatedAt": "9-Dec 6:36"
    },
    "gmpHistory": [
     {
@@ -755,6 +871,10 @@
     {
      "date": "2026-12-08",
      "gmp": 0.0
+    },
+    {
+     "date": "2026-12-09",
+     "gmp": 0.0
     }
    ],
    "about": null,
@@ -765,7 +885,7 @@
    "name": "Integris Medtech",
    "symbol": "INTEGRIS",
    "type": "MAINBOARD",
-   "status": "OPEN",
+   "status": "CLOSED",
    "datesTba": false,
    "logo": null,
    "webUrl": "https://www.investorgain.com/gmp/integris-medtech-ipo/2029/",
@@ -777,14 +897,14 @@
    "priceMax": 473.0,
    "lotSize": 31,
    "issueSizeCr": 1112.6,
-   "subscriptionTotal": 0.23,
+   "subscriptionTotal": 1.97,
    "listingPrice": null,
    "currentPrice": null,
    "pe": 17.57,
    "gmp": {
-    "price": 7.0,
-    "percent": 1.48,
-    "updatedAt": "8-Dec 10:02"
+    "price": 4.0,
+    "percent": 0.85,
+    "updatedAt": "9-Dec 6:37"
    },
    "gmpHistory": [
     {
@@ -842,6 +962,10 @@
     {
      "date": "2026-12-08",
      "gmp": 7.0
+    },
+    {
+     "date": "2026-12-09",
+     "gmp": 4.0
     }
    ],
    "about": null,
@@ -871,7 +995,7 @@
    "gmp": {
     "price": 1.0,
     "percent": 1.11,
-    "updatedAt": "8-Dec 10:02"
+    "updatedAt": "9-Dec 6:37"
    },
    "gmpHistory": [
     {
@@ -896,6 +1020,10 @@
     },
     {
      "date": "2026-12-08",
+     "gmp": 1.0
+    },
+    {
+     "date": "2026-12-09",
      "gmp": 1.0
     }
    ],
@@ -924,9 +1052,9 @@
    "currentPrice": null,
    "pe": 45.88,
    "gmp": {
-    "price": 235.0,
-    "percent": 35.77,
-    "updatedAt": "8-Dec 10:02"
+    "price": 224.0,
+    "percent": 34.09,
+    "updatedAt": "9-Dec 6:37"
    },
    "gmpHistory": [
     {
@@ -940,6 +1068,10 @@
     {
      "date": "2026-12-08",
      "gmp": 235.0
+    },
+    {
+     "date": "2026-12-09",
+     "gmp": 224.0
     }
    ],
    "about": null,
@@ -967,9 +1099,9 @@
    "currentPrice": null,
    "pe": 28.39,
    "gmp": {
-    "price": 0.5,
-    "percent": 0.45,
-    "updatedAt": "8-Dec 10:02"
+    "price": 1.3,
+    "percent": 1.17,
+    "updatedAt": "9-Dec 6:37"
    },
    "gmpHistory": [
     {
@@ -999,6 +1131,10 @@
     {
      "date": "2026-12-08",
      "gmp": 0.5
+    },
+    {
+     "date": "2026-12-09",
+     "gmp": 1.3
     }
    ],
    "about": null,
@@ -1026,9 +1162,9 @@
    "currentPrice": null,
    "pe": 17.33,
    "gmp": {
-    "price": 10.0,
-    "percent": 15.38,
-    "updatedAt": "8-Dec 10:02"
+    "price": 12.75,
+    "percent": 19.62,
+    "updatedAt": "9-Dec 6:37"
    },
    "gmpHistory": [
     {
@@ -1082,6 +1218,10 @@
     {
      "date": "2026-12-08",
      "gmp": 10.0
+    },
+    {
+     "date": "2026-12-09",
+     "gmp": 12.75
     }
    ],
    "about": null,
@@ -1106,7 +1246,7 @@
    "issueSizeCr": 125.16,
    "subscriptionTotal": 218.26,
    "listingPrice": 172.0,
-   "currentPrice": null,
+   "currentPrice": 180.6,
    "pe": 17.6,
    "gmp": {
     "price": 13.0,
@@ -1153,6 +1293,10 @@
     {
      "date": "2026-12-08",
      "gmp": 13.0
+    },
+    {
+     "date": "2026-12-09",
+     "gmp": 13.0
     }
    ],
    "about": null,
@@ -1177,7 +1321,7 @@
    "issueSizeCr": 54.0,
    "subscriptionTotal": 28.56,
    "listingPrice": 200.0,
-   "currentPrice": null,
+   "currentPrice": 210.0,
    "pe": 17.65,
    "gmp": {
     "price": 13.0,
@@ -1224,6 +1368,10 @@
     {
      "date": "2026-12-08",
      "gmp": 13.0
+    },
+    {
+     "date": "2026-12-09",
+     "gmp": 13.0
     }
    ],
    "about": null,
@@ -1248,7 +1396,7 @@
    "issueSizeCr": 35.64,
    "subscriptionTotal": 1.8,
    "listingPrice": 99.9,
-   "currentPrice": 98.5,
+   "currentPrice": 93.6,
    "pe": 15.59,
    "gmp": {
     "price": 0.0,
@@ -1291,6 +1439,10 @@
     {
      "date": "2026-12-08",
      "gmp": 0.0
+    },
+    {
+     "date": "2026-12-09",
+     "gmp": 0.0
     }
    ],
    "about": null,
@@ -1315,7 +1467,7 @@
    "issueSizeCr": 360.76,
    "subscriptionTotal": 3.1,
    "listingPrice": 192.0,
-   "currentPrice": 191.12,
+   "currentPrice": 189.27,
    "pe": 34.29,
    "gmp": {
     "price": 1.5,
@@ -1378,6 +1530,10 @@
     {
      "date": "2026-12-08",
      "gmp": 1.5
+    },
+    {
+     "date": "2026-12-09",
+     "gmp": 1.5
     }
    ],
    "about": null,
@@ -1402,7 +1558,7 @@
    "issueSizeCr": 93.66,
    "subscriptionTotal": 1.69,
    "listingPrice": 141.0,
-   "currentPrice": 114.95,
+   "currentPrice": 109.25,
    "pe": 15.01,
    "gmp": {
     "price": 1.0,
@@ -1464,6 +1620,10 @@
     },
     {
      "date": "2026-12-08",
+     "gmp": 1.0
+    },
+    {
+     "date": "2026-12-09",
      "gmp": 1.0
     }
    ],
@@ -1576,6 +1736,10 @@
     {
      "date": "2026-12-08",
      "gmp": 23.0
+    },
+    {
+     "date": "2026-12-09",
+     "gmp": 23.0
     }
    ],
    "about": null,
@@ -1600,7 +1764,7 @@
    "issueSizeCr": 8981.12,
    "subscriptionTotal": 1.52,
    "listingPrice": 134.0,
-   "currentPrice": 136.04,
+   "currentPrice": 135.95,
    "pe": 8.42,
    "gmp": {
     "price": 0.7,
@@ -1682,6 +1846,10 @@
     },
     {
      "date": "2026-12-08",
+     "gmp": 0.7
+    },
+    {
+     "date": "2026-12-09",
      "gmp": 0.7
     }
    ],
@@ -1808,6 +1976,10 @@
     {
      "date": "2026-12-08",
      "gmp": 17.0
+    },
+    {
+     "date": "2026-12-09",
+     "gmp": 17.0
     }
    ],
    "about": null,
@@ -1840,10 +2012,6 @@
     "updatedAt": "11-Nov 9:37"
    },
    "gmpHistory": [
-    {
-     "date": "2026-11-08",
-     "gmp": 0.0
-    },
     {
      "date": "2026-11-09",
      "gmp": 0.0
@@ -1942,6 +2110,10 @@
     },
     {
      "date": "2026-12-08",
+     "gmp": 0.0
+    },
+    {
+     "date": "2026-12-09",
      "gmp": 0.0
     }
    ],
@@ -1976,10 +2148,6 @@
    },
    "gmpHistory": [
     {
-     "date": "2026-11-08",
-     "gmp": 1.0
-    },
-    {
      "date": "2026-11-09",
      "gmp": 1.0
     },
@@ -2077,6 +2245,10 @@
     },
     {
      "date": "2026-12-08",
+     "gmp": 1.0
+    },
+    {
+     "date": "2026-12-09",
      "gmp": 1.0
     }
    ],
@@ -2111,10 +2283,6 @@
    },
    "gmpHistory": [
     {
-     "date": "2026-11-08",
-     "gmp": 0.0
-    },
-    {
      "date": "2026-11-09",
      "gmp": 0.0
     },
@@ -2208,6 +2376,10 @@
     },
     {
      "date": "2026-12-08",
+     "gmp": 0.0
+    },
+    {
+     "date": "2026-12-09",
      "gmp": 0.0
     }
    ],
@@ -2242,10 +2414,6 @@
    },
    "gmpHistory": [
     {
-     "date": "2026-11-08",
-     "gmp": 105.0
-    },
-    {
      "date": "2026-11-09",
      "gmp": 105.0
     },
@@ -2343,6 +2511,10 @@
     },
     {
      "date": "2026-12-08",
+     "gmp": 105.0
+    },
+    {
+     "date": "2026-12-09",
      "gmp": 105.0
     }
    ],
@@ -2377,10 +2549,6 @@
    },
    "gmpHistory": [
     {
-     "date": "2026-11-08",
-     "gmp": 8.0
-    },
-    {
      "date": "2026-11-09",
      "gmp": 8.0
     },
@@ -2475,6 +2643,10 @@
     {
      "date": "2026-12-08",
      "gmp": 8.0
+    },
+    {
+     "date": "2026-12-09",
+     "gmp": 8.0
     }
    ],
    "about": null,
@@ -2507,10 +2679,6 @@
     "updatedAt": "6-Nov 9:37"
    },
    "gmpHistory": [
-    {
-     "date": "2026-11-08",
-     "gmp": 27.0
-    },
     {
      "date": "2026-11-09",
      "gmp": 27.0
@@ -2610,6 +2778,10 @@
     {
      "date": "2026-12-08",
      "gmp": 27.0
+    },
+    {
+     "date": "2026-12-09",
+     "gmp": 27.0
     }
    ],
    "about": null,
@@ -2642,10 +2814,6 @@
     "updatedAt": "5-Nov 9:37"
    },
    "gmpHistory": [
-    {
-     "date": "2026-11-08",
-     "gmp": 8.0
-    },
     {
      "date": "2026-11-09",
      "gmp": 8.0
@@ -2740,6 +2908,10 @@
     },
     {
      "date": "2026-12-08",
+     "gmp": 8.0
+    },
+    {
+     "date": "2026-12-09",
      "gmp": 8.0
     }
    ],
@@ -15915,181 +16087,6 @@
    ],
    "about": null,
    "detailsUrl": "https://www.google.com/search?q=Helloji+Holidays+IPO+company+profile"
-  },
-  {
-   "id": "speb-adhesives-ipo",
-   "name": "Speb Adhesives",
-   "symbol": "SPEB",
-   "type": "SME",
-   "status": "LISTED",
-   "datesTba": false,
-   "logo": null,
-   "webUrl": null,
-   "openDate": null,
-   "closeDate": null,
-   "allotmentDate": null,
-   "listingDate": "2025-12-08",
-   "priceMin": null,
-   "priceMax": 56.0,
-   "lotSize": null,
-   "issueSizeCr": 33.73,
-   "subscriptionTotal": 2.34,
-   "listingPrice": 60.0,
-   "currentPrice": 74.0,
-   "pe": null,
-   "gmp": {
-    "price": 0.0,
-    "percent": 0.0,
-    "updatedAt": null
-   },
-   "gmpHistory": [
-    {
-     "date": "2025-12-07",
-     "gmp": 0.0
-    }
-   ],
-   "about": null,
-   "detailsUrl": "https://www.google.com/search?q=Speb+Adhesives+IPO+company+profile"
-  },
-  {
-   "id": "ravelcare-ipo",
-   "name": "Ravelcare",
-   "symbol": "RAVELCARE",
-   "type": "SME",
-   "status": "LISTED",
-   "datesTba": false,
-   "logo": null,
-   "webUrl": null,
-   "openDate": null,
-   "closeDate": null,
-   "allotmentDate": null,
-   "listingDate": "2025-12-08",
-   "priceMin": null,
-   "priceMax": 130.0,
-   "lotSize": null,
-   "issueSizeCr": 24.1,
-   "subscriptionTotal": 437.6,
-   "listingPrice": 201.0,
-   "currentPrice": 93.0,
-   "pe": null,
-   "gmp": {
-    "price": 75.0,
-    "percent": 57.69,
-    "updatedAt": null
-   },
-   "gmpHistory": [
-    {
-     "date": "2025-12-07",
-     "gmp": 75.0
-    }
-   ],
-   "about": null,
-   "detailsUrl": "https://www.google.com/search?q=Ravelcare+IPO+company+profile"
-  },
-  {
-   "id": "invicta-diagnostic-ipo",
-   "name": "Invicta Diagnostic",
-   "symbol": "INVICTA",
-   "type": "SME",
-   "status": "LISTED",
-   "datesTba": false,
-   "logo": null,
-   "webUrl": null,
-   "openDate": null,
-   "closeDate": null,
-   "allotmentDate": null,
-   "listingDate": "2025-12-08",
-   "priceMin": null,
-   "priceMax": 85.0,
-   "lotSize": null,
-   "issueSizeCr": 28.12,
-   "subscriptionTotal": 4.27,
-   "listingPrice": 99.0,
-   "currentPrice": 69.2,
-   "pe": null,
-   "gmp": {
-    "price": 0.0,
-    "percent": 0.0,
-    "updatedAt": null
-   },
-   "gmpHistory": [
-    {
-     "date": "2025-12-07",
-     "gmp": 0.0
-    }
-   ],
-   "about": null,
-   "detailsUrl": "https://www.google.com/search?q=Invicta+Diagnostic+IPO+company+profile"
-  },
-  {
-   "id": "clear-secured-services-ipo",
-   "name": "Clear Secured",
-   "symbol": "CLEAR",
-   "type": "SME",
-   "status": "LISTED",
-   "datesTba": false,
-   "logo": null,
-   "webUrl": null,
-   "openDate": null,
-   "closeDate": null,
-   "allotmentDate": null,
-   "listingDate": "2025-12-08",
-   "priceMin": null,
-   "priceMax": 132.0,
-   "lotSize": null,
-   "issueSizeCr": 85.6,
-   "subscriptionTotal": 8.83,
-   "listingPrice": 119.0,
-   "currentPrice": 69.75,
-   "pe": null,
-   "gmp": {
-    "price": 3.0,
-    "percent": 2.27,
-    "updatedAt": null
-   },
-   "gmpHistory": [
-    {
-     "date": "2025-12-07",
-     "gmp": 3.0
-    }
-   ],
-   "about": null,
-   "detailsUrl": "https://www.google.com/search?q=Clear+Secured+IPO+company+profile"
-  },
-  {
-   "id": "astron-multigrain-ipo",
-   "name": "Astron Multigrain",
-   "symbol": "ASTRON",
-   "type": "SME",
-   "status": "LISTED",
-   "datesTba": false,
-   "logo": null,
-   "webUrl": null,
-   "openDate": null,
-   "closeDate": null,
-   "allotmentDate": null,
-   "listingDate": "2025-12-08",
-   "priceMin": null,
-   "priceMax": 63.0,
-   "lotSize": null,
-   "issueSizeCr": 18.4,
-   "subscriptionTotal": 1.22,
-   "listingPrice": 50.4,
-   "currentPrice": 16.9,
-   "pe": null,
-   "gmp": {
-    "price": 0.0,
-    "percent": 0.0,
-    "updatedAt": null
-   },
-   "gmpHistory": [
-    {
-     "date": "2025-12-07",
-     "gmp": 0.0
-    }
-   ],
-   "about": null,
-   "detailsUrl": "https://www.google.com/search?q=Astron+Multigrain+IPO+company+profile"
   }
  ]
 }
