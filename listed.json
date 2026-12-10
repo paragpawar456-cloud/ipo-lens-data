@@ -6,7 +6,7 @@
   "ipoName": "A J Packaging",
   "issuePrice": 180,
   "issueSizeCr": 54,
-  "lastTradedPrice": 210,
+  "lastTradedPrice": 220.5,
   "listingDate": "2026-12-08",
   "listingDayClosePrice": 210,
   "listingGainPercent": 11.11,
@@ -1394,6 +1394,21 @@
   "subscriptionX": 3.22,
   "symbol": "544747"
  },
+ "encube-ethicals-ipo": {
+  "category": "Mainboard",
+  "gmp": 213,
+  "gmpPercent": 32.42,
+  "ipoName": "Encube Ethicals",
+  "issuePrice": 657,
+  "issueSizeCr": 2830.79,
+  "lastTradedPrice": null,
+  "listingDate": "2026-12-10",
+  "listingDayClosePrice": null,
+  "listingGainPercent": 43.84,
+  "listingPrice": 945,
+  "subscriptionX": 85.96,
+  "symbol": "ENCUBE, 545047"
+ },
  "ens-enterprises-ipo": {
   "category": "SME",
   "gmp": 5,
@@ -1918,21 +1933,6 @@
   "listingPrice": 335,
   "subscriptionX": 131.73,
   "symbol": "HDFIRE, 544994"
- },
- "helloji-holidays-ipo": {
-  "category": "SME",
-  "gmp": 9,
-  "gmpPercent": 7.63,
-  "ipoName": "Helloji Holidays",
-  "issuePrice": 118,
-  "issueSizeCr": 10.97,
-  "lastTradedPrice": 114.7,
-  "listingDate": "2025-12-09",
-  "listingDayClosePrice": 123.9,
-  "listingGainPercent": 0,
-  "listingPrice": 118,
-  "subscriptionX": 30.16,
-  "symbol": "544630"
  },
  "hero-motors-ipo": {
   "category": "Mainboard",
@@ -2796,7 +2796,7 @@
   "ipoName": "Matangi Rubber",
   "issuePrice": 172,
   "issueSizeCr": 125.16,
-  "lastTradedPrice": 180.6,
+  "lastTradedPrice": 189.63,
   "listingDate": "2026-12-08",
   "listingDayClosePrice": 181.6,
   "listingGainPercent": 0,
@@ -2999,6 +2999,21 @@
   "subscriptionX": 101.87,
   "symbol": "MONEYVIEW, 544953"
  },
+ "monomark-engineering-ipo": {
+  "category": "Mainboard",
+  "gmp": 12.75,
+  "gmpPercent": 19.62,
+  "ipoName": "Monomark Engineering",
+  "issuePrice": 65,
+  "issueSizeCr": 175.5,
+  "lastTradedPrice": 80.85,
+  "listingDate": "2026-12-09",
+  "listingDayClosePrice": 84.62,
+  "listingGainPercent": 18.46,
+  "listingPrice": 77,
+  "subscriptionX": 139.82,
+  "symbol": "MONOMARK, 545045"
+ },
  "mopshop-distribution-ipo": {
   "category": "SME",
   "gmp": 1,
@@ -3073,21 +3088,6 @@
   "listingPrice": 495,
   "subscriptionX": 1.18,
   "symbol": "544680"
- },
- "neochem-bio-ipo": {
-  "category": "SME",
-  "gmp": 2,
-  "gmpPercent": 2.04,
-  "ipoName": "Neochem Bio",
-  "issuePrice": 98,
-  "issueSizeCr": 44.97,
-  "lastTradedPrice": 106.25,
-  "listingDate": "2025-12-09",
-  "listingDayClosePrice": 111.8,
-  "listingGainPercent": 10.2,
-  "listingPrice": 108,
-  "subscriptionX": 15.52,
-  "symbol": "NEOCHEM"
  },
  "nephrocare-health-ipo": {
   "category": "Mainboard",
@@ -4694,6 +4694,21 @@
   "subscriptionX": 216.63,
   "symbol": "544793"
  },
+ "swara-baby-products-ipo": {
+  "category": "Mainboard",
+  "gmp": 1.3,
+  "gmpPercent": 1.17,
+  "ipoName": "Swara Baby Products",
+  "issuePrice": 111,
+  "issueSizeCr": 631.69,
+  "lastTradedPrice": 107.27,
+  "listingDate": "2026-12-09",
+  "listingDayClosePrice": 107.27,
+  "listingGainPercent": 0.99,
+  "listingPrice": 112.1,
+  "subscriptionX": 0.7,
+  "symbol": "SWARA, 545046"
+ },
  "swastika-infra-ipo": {
   "category": "Mainboard",
   "gmp": 7,
@@ -5143,6 +5158,21 @@
   "listingPrice": 215,
   "subscriptionX": 1.79,
   "symbol": "VNL, 544973"
+ },
+ "vishwas-refoils-consumer-ipo": {
+  "category": "SME",
+  "gmp": 2.5,
+  "gmpPercent": 2.78,
+  "ipoName": "Vishwas Refoils & Consumer",
+  "issuePrice": 90,
+  "issueSizeCr": 25.78,
+  "lastTradedPrice": null,
+  "listingDate": "2026-12-10",
+  "listingDayClosePrice": null,
+  "listingGainPercent": 6.67,
+  "listingPrice": 96,
+  "subscriptionX": 9.65,
+  "symbol": "545048"
  },
  "vivekanand-cotspin-ipo": {
   "category": "SME",
