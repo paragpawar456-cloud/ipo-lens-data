@@ -239,21 +239,6 @@
   "subscriptionX": 29.91,
   "symbol": "544858"
  },
- "aequs-ipo": {
-  "category": "Mainboard",
-  "gmp": 24,
-  "gmpPercent": 19.35,
-  "ipoName": "Aequs",
-  "issuePrice": 124,
-  "issueSizeCr": 921.81,
-  "lastTradedPrice": 219.54,
-  "listingDate": "2025-12-10",
-  "listingDayClosePrice": 151.5,
-  "listingGainPercent": 12.9,
-  "listingPrice": 140,
-  "subscriptionX": 104.26,
-  "symbol": "AEQUS, 544634"
- },
  "airpro-technology-ipo": {
   "category": "SME",
   "gmp": 0,
@@ -2204,6 +2189,21 @@
   "subscriptionX": 3.46,
   "symbol": "INNOVISION, 544732"
  },
+ "integris-medtech-ipo": {
+  "category": "Mainboard",
+  "gmp": 12,
+  "gmpPercent": 2.54,
+  "ipoName": "Integris Medtech",
+  "issuePrice": 473,
+  "issueSizeCr": 1112.6,
+  "lastTradedPrice": null,
+  "listingDate": "2026-12-11",
+  "listingDayClosePrice": null,
+  "listingGainPercent": 1.69,
+  "listingPrice": 481,
+  "subscriptionX": 1.97,
+  "symbol": "INTEGRIS, 545050"
+ },
  "jindal-supreme-ipo": {
   "category": "Mainboard",
   "gmp": 29,
@@ -2818,21 +2818,6 @@
   "listingPrice": 300.2,
   "subscriptionX": 536.8,
   "symbol": "MAXENGS"
- },
- "meesho-ipo": {
-  "category": "Mainboard",
-  "gmp": 42,
-  "gmpPercent": 37.84,
-  "ipoName": "Meesho",
-  "issuePrice": 111,
-  "issueSizeCr": 5421.2,
-  "lastTradedPrice": 233.48,
-  "listingDate": "2025-12-10",
-  "listingDayClosePrice": 170.2,
-  "listingGainPercent": 46.4,
-  "listingPrice": 162.5,
-  "subscriptionX": 81.76,
-  "symbol": "MEESHO, 544632"
  },
  "mehul-telecom-ipo": {
   "category": "SME",
@@ -4244,6 +4229,21 @@
   "subscriptionX": 2.2,
   "symbol": "544967"
  },
+ "shree-balajee-tapes-packaging-ipo": {
+  "category": "SME",
+  "gmp": 0,
+  "gmpPercent": 0,
+  "ipoName": "Shree Balajee Tapes & Packaging",
+  "issuePrice": 114,
+  "issueSizeCr": 16.54,
+  "lastTradedPrice": null,
+  "listingDate": "2026-12-11",
+  "listingDayClosePrice": null,
+  "listingGainPercent": 0,
+  "listingPrice": 114,
+  "subscriptionX": 2.61,
+  "symbol": "SBTAPES"
+ },
  "shree-balaji-mala-ipo": {
   "category": "SME",
   "gmp": 56,
@@ -4318,21 +4318,6 @@
   "listingPrice": 54.4,
   "subscriptionX": 6.7,
   "symbol": "SHREEDHAR"
- },
- "shri-kanha-stainless-ipo": {
-  "category": "SME",
-  "gmp": 0,
-  "gmpPercent": 0,
-  "ipoName": "Shri Kanha Stainless",
-  "issuePrice": 90,
-  "issueSizeCr": 46.28,
-  "lastTradedPrice": 20,
-  "listingDate": "2025-12-10",
-  "listingDayClosePrice": 83.6,
-  "listingGainPercent": -2.22,
-  "listingPrice": 88,
-  "subscriptionX": 2.76,
-  "symbol": "SHRIKANHA"
  },
  "shyam-dhani-industries-ipo": {
   "category": "SME",
@@ -4491,7 +4476,7 @@
   "ipoName": "Sonaselection India",
   "issuePrice": 99,
   "issueSizeCr": 141.57,
-  "lastTradedPrice": 105.13,
+  "lastTradedPrice": 149.01,
   "listingDate": "2026-09-24",
   "listingDayClosePrice": 107.42,
   "listingGainPercent": 3.34,
@@ -4829,6 +4814,21 @@
   "subscriptionX": 1.7,
   "symbol": "544740"
  },
+ "tmc-transformers-india-ipo": {
+  "category": "Mainboard",
+  "gmp": 14,
+  "gmpPercent": 2.18,
+  "ipoName": "Tmc Transformers (India)",
+  "issuePrice": 642,
+  "issueSizeCr": 550,
+  "lastTradedPrice": null,
+  "listingDate": "2026-12-11",
+  "listingDayClosePrice": null,
+  "listingGainPercent": 9.03,
+  "listingPrice": 700,
+  "subscriptionX": 3.5,
+  "symbol": "TMCINDIA, 545049"
+ },
  "tna-solutions-ipo": {
   "category": "SME",
   "gmp": 0,
@@ -4858,6 +4858,21 @@
   "listingPrice": 1160,
   "subscriptionX": 132.81,
   "symbol": "TONBO, 544999"
+ },
+ "travelstack-tech-ipo": {
+  "category": "Mainboard",
+  "gmp": 0,
+  "gmpPercent": 0,
+  "ipoName": "Travelstack Tech",
+  "issuePrice": 175,
+  "issueSizeCr": 662.65,
+  "lastTradedPrice": null,
+  "listingDate": "2026-12-11",
+  "listingDayClosePrice": null,
+  "listingGainPercent": -0.63,
+  "listingPrice": 173.9,
+  "subscriptionX": 0.96,
+  "symbol": "TRAVELPLUS, 545051"
  },
  "turtlemint-fintech-solutions-ipo": {
   "category": "Mainboard",
@@ -5099,21 +5114,6 @@
   "subscriptionX": 0.95,
   "symbol": "VICTORYEV"
  },
- "vidya-wires-ipo": {
-  "category": "Mainboard",
-  "gmp": 3.5,
-  "gmpPercent": 6.73,
-  "ipoName": "Vidya Wires",
-  "issuePrice": 52,
-  "issueSizeCr": 300.01,
-  "lastTradedPrice": 67.8,
-  "listingDate": "2025-12-10",
-  "listingDayClosePrice": 53.17,
-  "listingGainPercent": 0,
-  "listingPrice": 52,
-  "subscriptionX": 28.53,
-  "symbol": "VIDYAWIRES, 544633"
- },
  "vinit-mobile-ipo": {
   "category": "SME",
   "gmp": 0,
@@ -5166,9 +5166,9 @@
   "ipoName": "Vishwas Refoils & Consumer",
   "issuePrice": 90,
   "issueSizeCr": 25.78,
-  "lastTradedPrice": null,
+  "lastTradedPrice": 100.8,
   "listingDate": "2026-12-10",
-  "listingDayClosePrice": null,
+  "listingDayClosePrice": 100.8,
   "listingGainPercent": 6.67,
   "listingPrice": 96,
   "subscriptionX": 9.65,
