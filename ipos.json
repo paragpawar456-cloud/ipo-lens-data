@@ -2,7 +2,7 @@
  "version": 1,
  "source": "InvestorGain via Apify",
  "sourceUrl": "https://www.investorgain.com",
- "updatedAt": "2026-12-12T13:20:23+05:30",
+ "updatedAt": "2026-12-13T11:34:30+05:30",
  "ipos": [
   {
    "id": "ndr-invit-trust-invit",
@@ -28,7 +28,7 @@
    "gmp": {
     "price": 0.0,
     "percent": 0.0,
-    "updatedAt": "12-Dec 5:55"
+    "updatedAt": "13-Dec 5:55"
    },
    "gmpHistory": [
     {
@@ -37,6 +37,10 @@
     },
     {
      "date": "2026-12-12",
+     "gmp": 0.0
+    },
+    {
+     "date": "2026-12-13",
      "gmp": 0.0
     }
    ],
@@ -67,7 +71,7 @@
    "gmp": {
     "price": 0.0,
     "percent": 0.0,
-    "updatedAt": "12-Dec 5:55"
+    "updatedAt": "13-Dec 5:55"
    },
    "gmpHistory": [
     {
@@ -76,6 +80,10 @@
     },
     {
      "date": "2026-12-12",
+     "gmp": 0.0
+    },
+    {
+     "date": "2026-12-13",
      "gmp": 0.0
     }
    ],
@@ -105,12 +113,16 @@
    "pe": null,
    "gmp": {
     "price": 0.0,
-    "percent": null,
-    "updatedAt": "12-Dec 10:00"
+    "percent": 0.0,
+    "updatedAt": "13-Dec 5:55"
    },
    "gmpHistory": [
     {
      "date": "2026-12-12",
+     "gmp": 0.0
+    },
+    {
+     "date": "2026-12-13",
      "gmp": 0.0
     }
    ],
@@ -141,16 +153,55 @@
    "gmp": {
     "price": 0.0,
     "percent": 0.0,
-    "updatedAt": "12-Dec 5:55"
+    "updatedAt": "13-Dec 5:55"
    },
    "gmpHistory": [
     {
      "date": "2026-12-12",
      "gmp": 0.0
+    },
+    {
+     "date": "2026-12-13",
+     "gmp": 0.0
     }
    ],
    "about": null,
    "detailsUrl": "https://www.investorgain.com/ipo/hotel-polo-towers-ipo/1918/"
+  },
+  {
+   "id": "carlsberg-india-ipo",
+   "name": "Carlsberg India",
+   "symbol": "CARLSBERG",
+   "type": "MAINBOARD",
+   "status": "UPCOMING",
+   "datesTba": false,
+   "logo": null,
+   "webUrl": "https://www.investorgain.com/gmp/carlsberg-india-ipo/2343/",
+   "openDate": "2026-12-17",
+   "closeDate": "2026-12-21",
+   "allotmentDate": "2026-12-22",
+   "listingDate": "2026-12-24",
+   "priceMin": null,
+   "priceMax": null,
+   "lotSize": null,
+   "issueSizeCr": null,
+   "subscriptionTotal": null,
+   "listingPrice": null,
+   "currentPrice": null,
+   "pe": null,
+   "gmp": {
+    "price": 102.0,
+    "percent": 0.0,
+    "updatedAt": "13-Dec 11:02"
+   },
+   "gmpHistory": [
+    {
+     "date": "2026-12-13",
+     "gmp": 102.0
+    }
+   ],
+   "about": null,
+   "detailsUrl": "https://www.investorgain.com/ipo/carlsberg-india-ipo/2343/"
   },
   {
    "id": "appl-containers-ipo",
@@ -174,9 +225,9 @@
    "currentPrice": null,
    "pe": 71.47,
    "gmp": {
-    "price": 0.0,
-    "percent": 0.0,
-    "updatedAt": "12-Dec 12:56"
+    "price": 18.0,
+    "percent": 2.2,
+    "updatedAt": "13-Dec 11:02"
    },
    "gmpHistory": [
     {
@@ -186,6 +237,10 @@
     {
      "date": "2026-12-12",
      "gmp": 0.0
+    },
+    {
+     "date": "2026-12-13",
+     "gmp": 18.0
     }
    ],
    "about": null,
@@ -213,9 +268,9 @@
    "currentPrice": null,
    "pe": 13.6,
    "gmp": {
-    "price": 6.0,
-    "percent": 5.45,
-    "updatedAt": "12-Dec 13:02"
+    "price": 8.0,
+    "percent": 7.27,
+    "updatedAt": "13-Dec 11:02"
    },
    "gmpHistory": [
     {
@@ -233,6 +288,10 @@
     {
      "date": "2026-12-12",
      "gmp": 6.0
+    },
+    {
+     "date": "2026-12-13",
+     "gmp": 8.0
     }
    ],
    "about": {
@@ -266,7 +325,7 @@
    "gmp": {
     "price": 7.0,
     "percent": 9.72,
-    "updatedAt": "12-Dec 13:02"
+    "updatedAt": "13-Dec 11:02"
    },
    "gmpHistory": [
     {
@@ -275,6 +334,10 @@
     },
     {
      "date": "2026-12-12",
+     "gmp": 7.0
+    },
+    {
+     "date": "2026-12-13",
      "gmp": 7.0
     }
    ],
@@ -305,7 +368,7 @@
    "gmp": {
     "price": 0.0,
     "percent": 0.0,
-    "updatedAt": "12-Dec 12:54"
+    "updatedAt": "13-Dec 10:56"
    },
    "gmpHistory": [
     {
@@ -314,6 +377,10 @@
     },
     {
      "date": "2026-12-12",
+     "gmp": 0.0
+    },
+    {
+     "date": "2026-12-13",
      "gmp": 0.0
     }
    ],
@@ -344,7 +411,7 @@
    "gmp": {
     "price": 0.0,
     "percent": 0.0,
-    "updatedAt": "12-Dec 12:58"
+    "updatedAt": "13-Dec 11:00"
    },
    "gmpHistory": [
     {
@@ -353,6 +420,10 @@
     },
     {
      "date": "2026-12-12",
+     "gmp": 0.0
+    },
+    {
+     "date": "2026-12-13",
      "gmp": 0.0
     }
    ],
@@ -383,7 +454,7 @@
    "gmp": {
     "price": 0.0,
     "percent": 0.0,
-    "updatedAt": "12-Dec 12:55"
+    "updatedAt": "13-Dec 11:01"
    },
    "gmpHistory": [
     {
@@ -396,6 +467,10 @@
     },
     {
      "date": "2026-12-12",
+     "gmp": 0.0
+    },
+    {
+     "date": "2026-12-13",
      "gmp": 0.0
     }
    ],
@@ -426,7 +501,7 @@
    "gmp": {
     "price": 0.0,
     "percent": 0.0,
-    "updatedAt": "12-Dec 13:02"
+    "updatedAt": "13-Dec 10:55"
    },
    "gmpHistory": [
     {
@@ -439,6 +514,10 @@
     },
     {
      "date": "2026-12-12",
+     "gmp": 0.0
+    },
+    {
+     "date": "2026-12-13",
      "gmp": 0.0
     }
    ],
@@ -469,7 +548,7 @@
    "gmp": {
     "price": 0.5,
     "percent": 3.85,
-    "updatedAt": "12-Dec 12:56"
+    "updatedAt": "13-Dec 11:01"
    },
    "gmpHistory": [
     {
@@ -490,6 +569,10 @@
     },
     {
      "date": "2026-12-12",
+     "gmp": 0.5
+    },
+    {
+     "date": "2026-12-13",
      "gmp": 0.5
     }
    ],
@@ -520,7 +603,7 @@
    "gmp": {
     "price": 20.0,
     "percent": 11.24,
-    "updatedAt": "12-Dec 13:02"
+    "updatedAt": "13-Dec 11:02"
    },
    "gmpHistory": [
     {
@@ -537,6 +620,10 @@
     },
     {
      "date": "2026-12-12",
+     "gmp": 20.0
+    },
+    {
+     "date": "2026-12-13",
      "gmp": 20.0
     }
    ],
@@ -565,9 +652,9 @@
    "currentPrice": null,
    "pe": -43.94,
    "gmp": {
-    "price": 59.0,
-    "percent": 46.46,
-    "updatedAt": "12-Dec 13:02"
+    "price": 60.0,
+    "percent": 47.24,
+    "updatedAt": "13-Dec 11:02"
    },
    "gmpHistory": [
     {
@@ -589,6 +676,10 @@
     {
      "date": "2026-12-12",
      "gmp": 59.0
+    },
+    {
+     "date": "2026-12-13",
+     "gmp": 60.0
     }
    ],
    "about": {
@@ -620,9 +711,9 @@
    "currentPrice": null,
    "pe": 23.49,
    "gmp": {
-    "price": 4.25,
-    "percent": 2.37,
-    "updatedAt": "12-Dec 13:02"
+    "price": 5.0,
+    "percent": 2.79,
+    "updatedAt": "13-Dec 11:02"
    },
    "gmpHistory": [
     {
@@ -644,6 +735,10 @@
     {
      "date": "2026-12-12",
      "gmp": 4.25
+    },
+    {
+     "date": "2026-12-13",
+     "gmp": 5.0
     }
    ],
    "about": null,
@@ -671,9 +766,9 @@
    "currentPrice": null,
    "pe": 60.55,
    "gmp": {
-    "price": 81.0,
-    "percent": 19.19,
-    "updatedAt": "12-Dec 13:02"
+    "price": 82.0,
+    "percent": 19.43,
+    "updatedAt": "13-Dec 11:02"
    },
    "gmpHistory": [
     {
@@ -695,6 +790,10 @@
     {
      "date": "2026-12-12",
      "gmp": 81.0
+    },
+    {
+     "date": "2026-12-13",
+     "gmp": 82.0
     }
    ],
    "about": null,
@@ -724,7 +823,7 @@
    "gmp": {
     "price": 0.0,
     "percent": 0.0,
-    "updatedAt": "12-Dec 13:02"
+    "updatedAt": "13-Dec 11:02"
    },
    "gmpHistory": [
     {
@@ -745,6 +844,10 @@
     },
     {
      "date": "2026-12-12",
+     "gmp": 0.0
+    },
+    {
+     "date": "2026-12-13",
      "gmp": 0.0
     }
    ],
@@ -775,7 +878,7 @@
    "gmp": {
     "price": 1.0,
     "percent": 1.23,
-    "updatedAt": "12-Dec 13:02"
+    "updatedAt": "13-Dec 11:02"
    },
    "gmpHistory": [
     {
@@ -796,6 +899,10 @@
     },
     {
      "date": "2026-12-12",
+     "gmp": 1.0
+    },
+    {
+     "date": "2026-12-13",
      "gmp": 1.0
     }
    ],
@@ -824,9 +931,9 @@
    "currentPrice": null,
    "pe": 20.97,
    "gmp": {
-    "price": 0.6,
-    "percent": 0.46,
-    "updatedAt": "12-Dec 13:02"
+    "price": 0.75,
+    "percent": 0.58,
+    "updatedAt": "13-Dec 11:02"
    },
    "gmpHistory": [
     {
@@ -852,6 +959,10 @@
     {
      "date": "2026-12-12",
      "gmp": 0.6
+    },
+    {
+     "date": "2026-12-13",
+     "gmp": 0.75
     }
    ],
    "about": null,
@@ -881,7 +992,7 @@
    "gmp": {
     "price": 0.5,
     "percent": 0.47,
-    "updatedAt": "12-Dec 13:02"
+    "updatedAt": "13-Dec 11:02"
    },
    "gmpHistory": [
     {
@@ -906,6 +1017,10 @@
     },
     {
      "date": "2026-12-12",
+     "gmp": 0.5
+    },
+    {
+     "date": "2026-12-13",
      "gmp": 0.5
     }
    ],
@@ -936,7 +1051,7 @@
    "gmp": {
     "price": 0.0,
     "percent": 0.0,
-    "updatedAt": "12-Dec 13:02"
+    "updatedAt": "13-Dec 11:02"
    },
    "gmpHistory": [
     {
@@ -961,6 +1076,10 @@
     },
     {
      "date": "2026-12-12",
+     "gmp": 0.0
+    },
+    {
+     "date": "2026-12-13",
      "gmp": 0.0
     }
    ],
@@ -989,9 +1108,9 @@
    "currentPrice": null,
    "pe": 59.68,
    "gmp": {
-    "price": 0.75,
-    "percent": 0.34,
-    "updatedAt": "12-Dec 13:02"
+    "price": 2.75,
+    "percent": 1.24,
+    "updatedAt": "13-Dec 11:02"
    },
    "gmpHistory": [
     {
@@ -1017,6 +1136,10 @@
     {
      "date": "2026-12-12",
      "gmp": 0.75
+    },
+    {
+     "date": "2026-12-13",
+     "gmp": 2.75
     }
    ],
    "about": null,
@@ -1046,7 +1169,7 @@
    "gmp": {
     "price": 25.0,
     "percent": 10.42,
-    "updatedAt": "12-Dec 13:02"
+    "updatedAt": "13-Dec 11:02"
    },
    "gmpHistory": [
     {
@@ -1075,6 +1198,10 @@
     },
     {
      "date": "2026-12-12",
+     "gmp": 25.0
+    },
+    {
+     "date": "2026-12-13",
      "gmp": 25.0
     }
    ],
@@ -1105,7 +1232,7 @@
    "gmp": {
     "price": 1.0,
     "percent": 1.23,
-    "updatedAt": "12-Dec 13:02"
+    "updatedAt": "13-Dec 11:02"
    },
    "gmpHistory": [
     {
@@ -1134,6 +1261,10 @@
     },
     {
      "date": "2026-12-12",
+     "gmp": 1.0
+    },
+    {
+     "date": "2026-12-13",
      "gmp": 1.0
     }
    ],
@@ -1164,7 +1295,7 @@
    "gmp": {
     "price": 3.0,
     "percent": 4.29,
-    "updatedAt": "12-Dec 13:02"
+    "updatedAt": "13-Dec 11:02"
    },
    "gmpHistory": [
     {
@@ -1198,6 +1329,10 @@
     {
      "date": "2026-12-12",
      "gmp": 3.0
+    },
+    {
+     "date": "2026-12-13",
+     "gmp": 3.0
     }
    ],
    "about": null,
@@ -1227,7 +1362,7 @@
    "gmp": {
     "price": 0.5,
     "percent": 0.33,
-    "updatedAt": "12-Dec 13:02"
+    "updatedAt": "13-Dec 11:02"
    },
    "gmpHistory": [
     {
@@ -1256,6 +1391,10 @@
     },
     {
      "date": "2026-12-12",
+     "gmp": 0.5
+    },
+    {
+     "date": "2026-12-13",
      "gmp": 0.5
     }
    ],
@@ -1286,7 +1425,7 @@
    "gmp": {
     "price": 0.0,
     "percent": 0.0,
-    "updatedAt": "12-Dec 13:02"
+    "updatedAt": "13-Dec 11:02"
    },
    "gmpHistory": [
     {
@@ -1315,6 +1454,10 @@
     },
     {
      "date": "2026-12-12",
+     "gmp": 0.0
+    },
+    {
+     "date": "2026-12-13",
      "gmp": 0.0
     }
    ],
@@ -1379,6 +1522,10 @@
     {
      "date": "2026-12-12",
      "gmp": 0.0
+    },
+    {
+     "date": "2026-12-13",
+     "gmp": 0.0
     }
    ],
    "about": null,
@@ -1442,6 +1589,10 @@
     {
      "date": "2026-12-12",
      "gmp": 14.0
+    },
+    {
+     "date": "2026-12-13",
+     "gmp": 14.0
     }
    ],
    "about": null,
@@ -1504,6 +1655,10 @@
     },
     {
      "date": "2026-12-12",
+     "gmp": 0.0
+    },
+    {
+     "date": "2026-12-13",
      "gmp": 0.0
     }
    ],
@@ -1608,6 +1763,10 @@
     {
      "date": "2026-12-12",
      "gmp": 12.0
+    },
+    {
+     "date": "2026-12-13",
+     "gmp": 12.0
     }
    ],
    "about": null,
@@ -1679,6 +1838,10 @@
     {
      "date": "2026-12-12",
      "gmp": 2.5
+    },
+    {
+     "date": "2026-12-13",
+     "gmp": 2.5
     }
    ],
    "about": null,
@@ -1737,6 +1900,10 @@
     },
     {
      "date": "2026-12-12",
+     "gmp": 213.0
+    },
+    {
+     "date": "2026-12-13",
      "gmp": 213.0
     }
    ],
@@ -1812,6 +1979,10 @@
     },
     {
      "date": "2026-12-12",
+     "gmp": 1.3
+    },
+    {
+     "date": "2026-12-13",
      "gmp": 1.3
     }
    ],
@@ -1912,6 +2083,10 @@
     {
      "date": "2026-12-12",
      "gmp": 12.75
+    },
+    {
+     "date": "2026-12-13",
+     "gmp": 12.75
     }
    ],
    "about": null,
@@ -1998,6 +2173,10 @@
     },
     {
      "date": "2026-12-12",
+     "gmp": 13.0
+    },
+    {
+     "date": "2026-12-13",
      "gmp": 13.0
     }
    ],
@@ -2086,6 +2265,10 @@
     {
      "date": "2026-12-12",
      "gmp": 13.0
+    },
+    {
+     "date": "2026-12-13",
+     "gmp": 13.0
     }
    ],
    "about": null,
@@ -2168,6 +2351,10 @@
     },
     {
      "date": "2026-12-12",
+     "gmp": 0.0
+    },
+    {
+     "date": "2026-12-13",
      "gmp": 0.0
     }
    ],
@@ -2271,6 +2458,10 @@
     },
     {
      "date": "2026-12-12",
+     "gmp": 1.5
+    },
+    {
+     "date": "2026-12-13",
      "gmp": 1.5
     }
    ],
@@ -16462,111 +16653,6 @@
    ],
    "about": null,
    "detailsUrl": "https://www.google.com/search?q=Corona+Remedies+IPO+company+profile"
-  },
-  {
-   "id": "scalesauce-ipo",
-   "name": "ScaleSauce",
-   "symbol": "SCALESAUCE",
-   "type": "SME",
-   "status": "LISTED",
-   "datesTba": false,
-   "logo": null,
-   "webUrl": null,
-   "openDate": null,
-   "closeDate": null,
-   "allotmentDate": null,
-   "listingDate": "2025-12-12",
-   "priceMin": null,
-   "priceMax": 107.0,
-   "lotSize": null,
-   "issueSizeCr": 40.21,
-   "subscriptionTotal": 2.19,
-   "listingPrice": 203.3,
-   "currentPrice": 228.65,
-   "pe": null,
-   "gmp": {
-    "price": 80.0,
-    "percent": 74.77,
-    "updatedAt": null
-   },
-   "gmpHistory": [
-    {
-     "date": "2025-12-11",
-     "gmp": 80.0
-    }
-   ],
-   "about": null,
-   "detailsUrl": "https://www.google.com/search?q=ScaleSauce+IPO+company+profile"
-  },
-  {
-   "id": "methodhub-software-ipo",
-   "name": "Methodhub Software",
-   "symbol": "METHODHUB",
-   "type": "SME",
-   "status": "LISTED",
-   "datesTba": false,
-   "logo": null,
-   "webUrl": null,
-   "openDate": null,
-   "closeDate": null,
-   "allotmentDate": null,
-   "listingDate": "2025-12-12",
-   "priceMin": null,
-   "priceMax": 194.0,
-   "lotSize": null,
-   "issueSizeCr": 102.49,
-   "subscriptionTotal": 29.78,
-   "listingPrice": 155.2,
-   "currentPrice": 67.02,
-   "pe": null,
-   "gmp": {
-    "price": 17.0,
-    "percent": 8.76,
-    "updatedAt": null
-   },
-   "gmpHistory": [
-    {
-     "date": "2025-12-11",
-     "gmp": 17.0
-    }
-   ],
-   "about": null,
-   "detailsUrl": "https://www.google.com/search?q=Methodhub+Software+IPO+company+profile"
-  },
-  {
-   "id": "flywings-simulator-ipo",
-   "name": "Flywings Simulator Training",
-   "symbol": "FLYWINGS",
-   "type": "SME",
-   "status": "LISTED",
-   "datesTba": false,
-   "logo": null,
-   "webUrl": null,
-   "openDate": null,
-   "closeDate": null,
-   "allotmentDate": null,
-   "listingDate": "2025-12-12",
-   "priceMin": null,
-   "priceMax": 191.0,
-   "lotSize": null,
-   "issueSizeCr": 57.05,
-   "subscriptionTotal": 1.67,
-   "listingPrice": 195.0,
-   "currentPrice": 292.45,
-   "pe": null,
-   "gmp": {
-    "price": 0.0,
-    "percent": 0.0,
-    "updatedAt": null
-   },
-   "gmpHistory": [
-    {
-     "date": "2025-12-11",
-     "gmp": 0.0
-    }
-   ],
-   "about": null,
-   "detailsUrl": "https://www.google.com/search?q=Flywings+Simulator+Training+IPO+company+profile"
   }
  ]
 }

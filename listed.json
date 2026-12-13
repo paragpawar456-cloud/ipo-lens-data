@@ -1529,21 +1529,6 @@
   "subscriptionX": 2.12,
   "symbol": "544904"
  },
- "flywings-simulator-ipo": {
-  "category": "SME",
-  "gmp": 0,
-  "gmpPercent": 0,
-  "ipoName": "Flywings Simulator Training",
-  "issuePrice": 191,
-  "issueSizeCr": 57.05,
-  "lastTradedPrice": 292.45,
-  "listingDate": "2025-12-12",
-  "listingDayClosePrice": 204.75,
-  "listingGainPercent": 2.09,
-  "listingPrice": 195,
-  "subscriptionX": 1.67,
-  "symbol": "FWSTC"
- },
  "foodlink-fb-ipo": {
   "category": "Mainboard",
   "gmp": 1.5,
@@ -2849,21 +2834,6 @@
   "subscriptionX": 8.47,
   "symbol": "METALIC"
  },
- "methodhub-software-ipo": {
-  "category": "SME",
-  "gmp": 17,
-  "gmpPercent": 8.76,
-  "ipoName": "Methodhub Software",
-  "issuePrice": 194,
-  "issueSizeCr": 102.49,
-  "lastTradedPrice": 67.02,
-  "listingDate": "2025-12-12",
-  "listingDayClosePrice": 162.9,
-  "listingGainPercent": -20,
-  "listingPrice": 155.2,
-  "subscriptionX": 29.78,
-  "symbol": "544637"
- },
  "milky-mist-dairy-food-ipo": {
   "category": "Mainboard",
   "gmp": 19.7,
@@ -3988,21 +3958,6 @@
   "listingPrice": 613.3,
   "subscriptionX": 41.73,
   "symbol": "SBIFUNDS, 544829"
- },
- "scalesauce-ipo": {
-  "category": "SME",
-  "gmp": 80,
-  "gmpPercent": 74.77,
-  "ipoName": "ScaleSauce",
-  "issuePrice": 107,
-  "issueSizeCr": 40.21,
-  "lastTradedPrice": 228.65,
-  "listingDate": "2025-12-12",
-  "listingDayClosePrice": 193.15,
-  "listingGainPercent": 90,
-  "listingPrice": 203.3,
-  "subscriptionX": 2.19,
-  "symbol": "ENCOMPAS"
  },
  "sedemac-mechatronics-ipo": {
   "category": "Mainboard",
