@@ -2,7 +2,7 @@
  "version": 1,
  "source": "InvestorGain via Apify",
  "sourceUrl": "https://www.investorgain.com",
- "updatedAt": "2026-12-13T11:34:30+05:30",
+ "updatedAt": "2026-12-14T11:22:58+05:30",
  "ipos": [
   {
    "id": "ndr-invit-trust-invit",
@@ -28,7 +28,7 @@
    "gmp": {
     "price": 0.0,
     "percent": 0.0,
-    "updatedAt": "13-Dec 5:55"
+    "updatedAt": "14-Dec 5:55"
    },
    "gmpHistory": [
     {
@@ -42,10 +42,49 @@
     {
      "date": "2026-12-13",
      "gmp": 0.0
+    },
+    {
+     "date": "2026-12-14",
+     "gmp": 0.0
     }
    ],
    "about": null,
    "detailsUrl": "https://www.investorgain.com/ipo/ndr-invit-trust-invit/2390/"
+  },
+  {
+   "id": "apar-advertisers-ipo",
+   "name": "Apar Advertisers",
+   "symbol": "APAR",
+   "type": "SME",
+   "status": "UPCOMING",
+   "datesTba": false,
+   "logo": null,
+   "webUrl": "https://www.investorgain.com/gmp/apar-advertisers-ipo/2350/",
+   "openDate": "2026-12-18",
+   "closeDate": "2026-12-22",
+   "allotmentDate": "2026-12-23",
+   "listingDate": "2026-12-28",
+   "priceMin": null,
+   "priceMax": 75.0,
+   "lotSize": 1600,
+   "issueSizeCr": 18.74,
+   "subscriptionTotal": null,
+   "listingPrice": null,
+   "currentPrice": null,
+   "pe": 7.46,
+   "gmp": {
+    "price": 0.0,
+    "percent": 0.0,
+    "updatedAt": "14-Dec 10:59"
+   },
+   "gmpHistory": [
+    {
+     "date": "2026-12-14",
+     "gmp": 0.0
+    }
+   ],
+   "about": null,
+   "detailsUrl": "https://www.investorgain.com/ipo/apar-advertisers-ipo/2350/"
   },
   {
    "id": "anjali-labtech-ipo",
@@ -71,7 +110,7 @@
    "gmp": {
     "price": 0.0,
     "percent": 0.0,
-    "updatedAt": "13-Dec 5:55"
+    "updatedAt": "14-Dec 5:55"
    },
    "gmpHistory": [
     {
@@ -84,6 +123,10 @@
     },
     {
      "date": "2026-12-13",
+     "gmp": 0.0
+    },
+    {
+     "date": "2026-12-14",
      "gmp": 0.0
     }
    ],
@@ -104,17 +147,17 @@
    "allotmentDate": "2026-12-22",
    "listingDate": "2026-12-24",
    "priceMin": null,
-   "priceMax": null,
-   "lotSize": null,
-   "issueSizeCr": null,
+   "priceMax": 153.0,
+   "lotSize": 90,
+   "issueSizeCr": 293.02,
    "subscriptionTotal": null,
    "listingPrice": null,
    "currentPrice": null,
-   "pe": null,
+   "pe": 18.64,
    "gmp": {
     "price": 0.0,
     "percent": 0.0,
-    "updatedAt": "13-Dec 5:55"
+    "updatedAt": "14-Dec 11:01"
    },
    "gmpHistory": [
     {
@@ -123,6 +166,10 @@
     },
     {
      "date": "2026-12-13",
+     "gmp": 0.0
+    },
+    {
+     "date": "2026-12-14",
      "gmp": 0.0
     }
    ],
@@ -143,17 +190,17 @@
    "allotmentDate": "2026-12-22",
    "listingDate": "2026-12-24",
    "priceMin": null,
-   "priceMax": null,
-   "lotSize": null,
-   "issueSizeCr": null,
+   "priceMax": 268.0,
+   "lotSize": 55,
+   "issueSizeCr": 418.0,
    "subscriptionTotal": null,
    "listingPrice": null,
    "currentPrice": null,
-   "pe": null,
+   "pe": 71.66,
    "gmp": {
     "price": 0.0,
     "percent": 0.0,
-    "updatedAt": "13-Dec 5:55"
+    "updatedAt": "14-Dec 11:00"
    },
    "gmpHistory": [
     {
@@ -163,10 +210,49 @@
     {
      "date": "2026-12-13",
      "gmp": 0.0
+    },
+    {
+     "date": "2026-12-14",
+     "gmp": 0.0
     }
    ],
    "about": null,
    "detailsUrl": "https://www.investorgain.com/ipo/hotel-polo-towers-ipo/1918/"
+  },
+  {
+   "id": "harit-industries-ipo",
+   "name": "Harit Industries",
+   "symbol": "HARIT",
+   "type": "SME",
+   "status": "UPCOMING",
+   "datesTba": false,
+   "logo": null,
+   "webUrl": "https://www.investorgain.com/gmp/harit-industries-ipo/2221/",
+   "openDate": "2026-12-17",
+   "closeDate": "2026-12-21",
+   "allotmentDate": "2026-12-22",
+   "listingDate": "2026-12-24",
+   "priceMin": null,
+   "priceMax": 120.0,
+   "lotSize": 1200,
+   "issueSizeCr": 70.0,
+   "subscriptionTotal": null,
+   "listingPrice": null,
+   "currentPrice": null,
+   "pe": 12.62,
+   "gmp": {
+    "price": 0.0,
+    "percent": 0.0,
+    "updatedAt": "14-Dec 11:01"
+   },
+   "gmpHistory": [
+    {
+     "date": "2026-12-14",
+     "gmp": 0.0
+    }
+   ],
+   "about": null,
+   "detailsUrl": "https://www.investorgain.com/ipo/harit-industries-ipo/2221/"
   },
   {
    "id": "carlsberg-india-ipo",
@@ -182,22 +268,26 @@
    "allotmentDate": "2026-12-22",
    "listingDate": "2026-12-24",
    "priceMin": null,
-   "priceMax": null,
-   "lotSize": null,
-   "issueSizeCr": null,
+   "priceMax": 425.0,
+   "lotSize": 35,
+   "issueSizeCr": 3672.8,
    "subscriptionTotal": null,
    "listingPrice": null,
    "currentPrice": null,
-   "pe": null,
+   "pe": 45.8,
    "gmp": {
-    "price": 102.0,
-    "percent": 0.0,
-    "updatedAt": "13-Dec 11:02"
+    "price": 120.0,
+    "percent": 28.24,
+    "updatedAt": "14-Dec 11:02"
    },
    "gmpHistory": [
     {
      "date": "2026-12-13",
      "gmp": 102.0
+    },
+    {
+     "date": "2026-12-14",
+     "gmp": 120.0
     }
    ],
    "about": null,
@@ -227,7 +317,7 @@
    "gmp": {
     "price": 18.0,
     "percent": 2.2,
-    "updatedAt": "13-Dec 11:02"
+    "updatedAt": "14-Dec 11:02"
    },
    "gmpHistory": [
     {
@@ -240,6 +330,10 @@
     },
     {
      "date": "2026-12-13",
+     "gmp": 18.0
+    },
+    {
+     "date": "2026-12-14",
      "gmp": 18.0
     }
    ],
@@ -268,9 +362,9 @@
    "currentPrice": null,
    "pe": 13.6,
    "gmp": {
-    "price": 8.0,
-    "percent": 7.27,
-    "updatedAt": "13-Dec 11:02"
+    "price": 9.0,
+    "percent": 8.18,
+    "updatedAt": "14-Dec 11:02"
    },
    "gmpHistory": [
     {
@@ -292,6 +386,10 @@
     {
      "date": "2026-12-13",
      "gmp": 8.0
+    },
+    {
+     "date": "2026-12-14",
+     "gmp": 9.0
     }
    ],
    "about": {
@@ -325,7 +423,7 @@
    "gmp": {
     "price": 7.0,
     "percent": 9.72,
-    "updatedAt": "13-Dec 11:02"
+    "updatedAt": "14-Dec 11:02"
    },
    "gmpHistory": [
     {
@@ -338,6 +436,10 @@
     },
     {
      "date": "2026-12-13",
+     "gmp": 7.0
+    },
+    {
+     "date": "2026-12-14",
      "gmp": 7.0
     }
    ],
@@ -368,7 +470,7 @@
    "gmp": {
     "price": 0.0,
     "percent": 0.0,
-    "updatedAt": "13-Dec 10:56"
+    "updatedAt": "14-Dec 10:53"
    },
    "gmpHistory": [
     {
@@ -381,6 +483,10 @@
     },
     {
      "date": "2026-12-13",
+     "gmp": 0.0
+    },
+    {
+     "date": "2026-12-14",
      "gmp": 0.0
     }
    ],
@@ -411,7 +517,7 @@
    "gmp": {
     "price": 0.0,
     "percent": 0.0,
-    "updatedAt": "13-Dec 11:00"
+    "updatedAt": "14-Dec 11:00"
    },
    "gmpHistory": [
     {
@@ -424,6 +530,10 @@
     },
     {
      "date": "2026-12-13",
+     "gmp": 0.0
+    },
+    {
+     "date": "2026-12-14",
      "gmp": 0.0
     }
    ],
@@ -454,7 +564,7 @@
    "gmp": {
     "price": 0.0,
     "percent": 0.0,
-    "updatedAt": "13-Dec 11:01"
+    "updatedAt": "14-Dec 10:54"
    },
    "gmpHistory": [
     {
@@ -471,6 +581,10 @@
     },
     {
      "date": "2026-12-13",
+     "gmp": 0.0
+    },
+    {
+     "date": "2026-12-14",
      "gmp": 0.0
     }
    ],
@@ -501,7 +615,7 @@
    "gmp": {
     "price": 0.0,
     "percent": 0.0,
-    "updatedAt": "13-Dec 10:55"
+    "updatedAt": "14-Dec 10:54"
    },
    "gmpHistory": [
     {
@@ -518,6 +632,10 @@
     },
     {
      "date": "2026-12-13",
+     "gmp": 0.0
+    },
+    {
+     "date": "2026-12-14",
      "gmp": 0.0
     }
    ],
@@ -546,9 +664,9 @@
    "currentPrice": null,
    "pe": 19.7,
    "gmp": {
-    "price": 0.5,
-    "percent": 3.85,
-    "updatedAt": "13-Dec 11:01"
+    "price": 0.55,
+    "percent": 4.23,
+    "updatedAt": "14-Dec 10:54"
    },
    "gmpHistory": [
     {
@@ -574,6 +692,10 @@
     {
      "date": "2026-12-13",
      "gmp": 0.5
+    },
+    {
+     "date": "2026-12-14",
+     "gmp": 0.55
     }
    ],
    "about": null,
@@ -601,9 +723,9 @@
    "currentPrice": null,
    "pe": 16.39,
    "gmp": {
-    "price": 20.0,
-    "percent": 11.24,
-    "updatedAt": "13-Dec 11:02"
+    "price": 34.0,
+    "percent": 19.1,
+    "updatedAt": "14-Dec 11:02"
    },
    "gmpHistory": [
     {
@@ -625,6 +747,10 @@
     {
      "date": "2026-12-13",
      "gmp": 20.0
+    },
+    {
+     "date": "2026-12-14",
+     "gmp": 34.0
     }
    ],
    "about": null,
@@ -652,9 +778,9 @@
    "currentPrice": null,
    "pe": -43.94,
    "gmp": {
-    "price": 60.0,
-    "percent": 47.24,
-    "updatedAt": "13-Dec 11:02"
+    "price": 65.0,
+    "percent": 51.18,
+    "updatedAt": "14-Dec 11:02"
    },
    "gmpHistory": [
     {
@@ -680,6 +806,10 @@
     {
      "date": "2026-12-13",
      "gmp": 60.0
+    },
+    {
+     "date": "2026-12-14",
+     "gmp": 65.0
     }
    ],
    "about": {
@@ -711,9 +841,9 @@
    "currentPrice": null,
    "pe": 23.49,
    "gmp": {
-    "price": 5.0,
-    "percent": 2.79,
-    "updatedAt": "13-Dec 11:02"
+    "price": 4.0,
+    "percent": 2.23,
+    "updatedAt": "14-Dec 11:02"
    },
    "gmpHistory": [
     {
@@ -739,6 +869,10 @@
     {
      "date": "2026-12-13",
      "gmp": 5.0
+    },
+    {
+     "date": "2026-12-14",
+     "gmp": 4.0
     }
    ],
    "about": null,
@@ -768,7 +902,7 @@
    "gmp": {
     "price": 82.0,
     "percent": 19.43,
-    "updatedAt": "13-Dec 11:02"
+    "updatedAt": "14-Dec 11:02"
    },
    "gmpHistory": [
     {
@@ -793,6 +927,10 @@
     },
     {
      "date": "2026-12-13",
+     "gmp": 82.0
+    },
+    {
+     "date": "2026-12-14",
      "gmp": 82.0
     }
    ],
@@ -823,7 +961,7 @@
    "gmp": {
     "price": 0.0,
     "percent": 0.0,
-    "updatedAt": "13-Dec 11:02"
+    "updatedAt": "14-Dec 11:02"
    },
    "gmpHistory": [
     {
@@ -848,6 +986,10 @@
     },
     {
      "date": "2026-12-13",
+     "gmp": 0.0
+    },
+    {
+     "date": "2026-12-14",
      "gmp": 0.0
     }
    ],
@@ -878,7 +1020,7 @@
    "gmp": {
     "price": 1.0,
     "percent": 1.23,
-    "updatedAt": "13-Dec 11:02"
+    "updatedAt": "14-Dec 11:02"
    },
    "gmpHistory": [
     {
@@ -903,6 +1045,10 @@
     },
     {
      "date": "2026-12-13",
+     "gmp": 1.0
+    },
+    {
+     "date": "2026-12-14",
      "gmp": 1.0
     }
    ],
@@ -931,9 +1077,9 @@
    "currentPrice": null,
    "pe": 20.97,
    "gmp": {
-    "price": 0.75,
-    "percent": 0.58,
-    "updatedAt": "13-Dec 11:02"
+    "price": 0.5,
+    "percent": 0.38,
+    "updatedAt": "14-Dec 11:02"
    },
    "gmpHistory": [
     {
@@ -963,6 +1109,10 @@
     {
      "date": "2026-12-13",
      "gmp": 0.75
+    },
+    {
+     "date": "2026-12-14",
+     "gmp": 0.5
     }
    ],
    "about": null,
@@ -992,7 +1142,7 @@
    "gmp": {
     "price": 0.5,
     "percent": 0.47,
-    "updatedAt": "13-Dec 11:02"
+    "updatedAt": "14-Dec 11:02"
    },
    "gmpHistory": [
     {
@@ -1021,6 +1171,10 @@
     },
     {
      "date": "2026-12-13",
+     "gmp": 0.5
+    },
+    {
+     "date": "2026-12-14",
      "gmp": 0.5
     }
    ],
@@ -1051,7 +1205,7 @@
    "gmp": {
     "price": 0.0,
     "percent": 0.0,
-    "updatedAt": "13-Dec 11:02"
+    "updatedAt": "14-Dec 10:59"
    },
    "gmpHistory": [
     {
@@ -1081,6 +1235,10 @@
     {
      "date": "2026-12-13",
      "gmp": 0.0
+    },
+    {
+     "date": "2026-12-14",
+     "gmp": 0.0
     }
    ],
    "about": null,
@@ -1108,9 +1266,9 @@
    "currentPrice": null,
    "pe": 59.68,
    "gmp": {
-    "price": 2.75,
-    "percent": 1.24,
-    "updatedAt": "13-Dec 11:02"
+    "price": 8.0,
+    "percent": 3.6,
+    "updatedAt": "14-Dec 11:02"
    },
    "gmpHistory": [
     {
@@ -1140,6 +1298,10 @@
     {
      "date": "2026-12-13",
      "gmp": 2.75
+    },
+    {
+     "date": "2026-12-14",
+     "gmp": 8.0
     }
    ],
    "about": null,
@@ -1167,9 +1329,9 @@
    "currentPrice": null,
    "pe": 35.4,
    "gmp": {
-    "price": 25.0,
-    "percent": 10.42,
-    "updatedAt": "13-Dec 11:02"
+    "price": 22.0,
+    "percent": 9.17,
+    "updatedAt": "14-Dec 11:02"
    },
    "gmpHistory": [
     {
@@ -1203,6 +1365,10 @@
     {
      "date": "2026-12-13",
      "gmp": 25.0
+    },
+    {
+     "date": "2026-12-14",
+     "gmp": 22.0
     }
    ],
    "about": null,
@@ -1213,7 +1379,7 @@
    "name": "Yogiraj Powertech",
    "symbol": "YOGIRAJ",
    "type": "SME",
-   "status": "CLOSED",
+   "status": "LISTED",
    "datesTba": false,
    "logo": null,
    "webUrl": "https://www.investorgain.com/gmp/yogiraj-powertech-ipo/2258/",
@@ -1226,13 +1392,13 @@
    "lotSize": 1600,
    "issueSizeCr": 52.73,
    "subscriptionTotal": 1.75,
-   "listingPrice": null,
+   "listingPrice": 81.0,
    "currentPrice": null,
    "pe": 11.05,
    "gmp": {
     "price": 1.0,
     "percent": 1.23,
-    "updatedAt": "13-Dec 11:02"
+    "updatedAt": "14-Dec 9:37"
    },
    "gmpHistory": [
     {
@@ -1266,6 +1432,10 @@
     {
      "date": "2026-12-13",
      "gmp": 1.0
+    },
+    {
+     "date": "2026-12-14",
+     "gmp": 1.0
     }
    ],
    "about": null,
@@ -1276,7 +1446,7 @@
    "name": "Shreyas Fabtech",
    "symbol": "SHREYAS",
    "type": "SME",
-   "status": "CLOSED",
+   "status": "LISTED",
    "datesTba": false,
    "logo": null,
    "webUrl": "https://www.investorgain.com/gmp/shreyas-fabtech-ipo/1797/",
@@ -1289,13 +1459,13 @@
    "lotSize": 2000,
    "issueSizeCr": 40.4,
    "subscriptionTotal": 7.69,
-   "listingPrice": null,
+   "listingPrice": 79.95,
    "currentPrice": null,
    "pe": null,
    "gmp": {
     "price": 3.0,
     "percent": 4.29,
-    "updatedAt": "13-Dec 11:02"
+    "updatedAt": "14-Dec 9:37"
    },
    "gmpHistory": [
     {
@@ -1333,6 +1503,10 @@
     {
      "date": "2026-12-13",
      "gmp": 3.0
+    },
+    {
+     "date": "2026-12-14",
+     "gmp": 3.0
     }
    ],
    "about": null,
@@ -1343,7 +1517,7 @@
    "name": "Gujarat Victory Forging",
    "symbol": "GUJARAT",
    "type": "MAINBOARD",
-   "status": "CLOSED",
+   "status": "LISTED",
    "datesTba": false,
    "logo": null,
    "webUrl": "https://www.investorgain.com/gmp/gujarat-victory-forging-ipo/2237/",
@@ -1356,13 +1530,13 @@
    "lotSize": 98,
    "issueSizeCr": 281.2,
    "subscriptionTotal": 2.98,
-   "listingPrice": null,
+   "listingPrice": 152.0,
    "currentPrice": null,
    "pe": 20.54,
    "gmp": {
     "price": 0.5,
     "percent": 0.33,
-    "updatedAt": "13-Dec 11:02"
+    "updatedAt": "14-Dec 9:37"
    },
    "gmpHistory": [
     {
@@ -1396,6 +1570,10 @@
     {
      "date": "2026-12-13",
      "gmp": 0.5
+    },
+    {
+     "date": "2026-12-14",
+     "gmp": 0.5
     }
    ],
    "about": null,
@@ -1406,7 +1584,7 @@
    "name": "Cloud Interiors",
    "symbol": "CLOUD",
    "type": "SME",
-   "status": "CLOSED",
+   "status": "LISTED",
    "datesTba": false,
    "logo": null,
    "webUrl": "https://www.investorgain.com/gmp/cloud-interiors-ipo/2300/",
@@ -1419,13 +1597,13 @@
    "lotSize": 2000,
    "issueSizeCr": 43.03,
    "subscriptionTotal": 21.14,
-   "listingPrice": null,
+   "listingPrice": 63.0,
    "currentPrice": null,
    "pe": 9.87,
    "gmp": {
     "price": 0.0,
     "percent": 0.0,
-    "updatedAt": "13-Dec 11:02"
+    "updatedAt": "14-Dec 9:37"
    },
    "gmpHistory": [
     {
@@ -1458,6 +1636,10 @@
     },
     {
      "date": "2026-12-13",
+     "gmp": 0.0
+    },
+    {
+     "date": "2026-12-14",
      "gmp": 0.0
     }
    ],
@@ -1526,6 +1708,10 @@
     {
      "date": "2026-12-13",
      "gmp": 0.0
+    },
+    {
+     "date": "2026-12-14",
+     "gmp": 0.0
     }
    ],
    "about": null,
@@ -1593,6 +1779,10 @@
     {
      "date": "2026-12-13",
      "gmp": 14.0
+    },
+    {
+     "date": "2026-12-14",
+     "gmp": 14.0
     }
    ],
    "about": null,
@@ -1659,6 +1849,10 @@
     },
     {
      "date": "2026-12-13",
+     "gmp": 0.0
+    },
+    {
+     "date": "2026-12-14",
      "gmp": 0.0
     }
    ],
@@ -1767,6 +1961,10 @@
     {
      "date": "2026-12-13",
      "gmp": 12.0
+    },
+    {
+     "date": "2026-12-14",
+     "gmp": 12.0
     }
    ],
    "about": null,
@@ -1842,6 +2040,10 @@
     {
      "date": "2026-12-13",
      "gmp": 2.5
+    },
+    {
+     "date": "2026-12-14",
+     "gmp": 2.5
     }
    ],
    "about": null,
@@ -1904,6 +2106,10 @@
     },
     {
      "date": "2026-12-13",
+     "gmp": 213.0
+    },
+    {
+     "date": "2026-12-14",
      "gmp": 213.0
     }
    ],
@@ -1983,6 +2189,10 @@
     },
     {
      "date": "2026-12-13",
+     "gmp": 1.3
+    },
+    {
+     "date": "2026-12-14",
      "gmp": 1.3
     }
    ],
@@ -2087,6 +2297,10 @@
     {
      "date": "2026-12-13",
      "gmp": 12.75
+    },
+    {
+     "date": "2026-12-14",
+     "gmp": 12.75
     }
    ],
    "about": null,
@@ -2178,6 +2392,10 @@
     {
      "date": "2026-12-13",
      "gmp": 13.0
+    },
+    {
+     "date": "2026-12-14",
+     "gmp": 13.0
     }
    ],
    "about": null,
@@ -2268,6 +2486,10 @@
     },
     {
      "date": "2026-12-13",
+     "gmp": 13.0
+    },
+    {
+     "date": "2026-12-14",
      "gmp": 13.0
     }
    ],

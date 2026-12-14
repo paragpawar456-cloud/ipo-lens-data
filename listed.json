@@ -974,6 +974,21 @@
   "subscriptionX": 1,
   "symbol": "CLEANMAX, 544717"
  },
+ "cloud-interiors-ipo": {
+  "category": "SME",
+  "gmp": 0,
+  "gmpPercent": 0,
+  "ipoName": "Cloud Interiors",
+  "issuePrice": 66,
+  "issueSizeCr": 43.03,
+  "lastTradedPrice": null,
+  "listingDate": "2026-12-14",
+  "listingDayClosePrice": null,
+  "listingGainPercent": -4.55,
+  "listingPrice": 63,
+  "subscriptionX": 21.14,
+  "symbol": "545053"
+ },
  "cmr-green-technologies-ipo": {
   "category": "Mainboard",
   "gmp": 66.5,
@@ -1813,6 +1828,21 @@
   "listingPrice": 120,
   "subscriptionX": 5.21,
   "symbol": "GKSL, 544666"
+ },
+ "gujarat-victory-forging-ipo": {
+  "category": "Mainboard",
+  "gmp": 0.5,
+  "gmpPercent": 0.33,
+  "ipoName": "Gujarat Victory Forging",
+  "issuePrice": 152,
+  "issueSizeCr": 281.2,
+  "lastTradedPrice": null,
+  "listingDate": "2026-12-14",
+  "listingDayClosePrice": null,
+  "listingGainPercent": 0,
+  "listingPrice": 152,
+  "subscriptionX": 2.98,
+  "symbol": "GUJVICTORY, 545052"
  },
  "gulf-lloyds-ipo": {
   "category": "SME",
@@ -4259,6 +4289,21 @@
   "subscriptionX": 6.7,
   "symbol": "SHREEDHAR"
  },
+ "shreyas-fabtech-ipo": {
+  "category": "SME",
+  "gmp": 3,
+  "gmpPercent": 4.29,
+  "ipoName": "Shreyas Fabtech",
+  "issuePrice": 70,
+  "issueSizeCr": 40.4,
+  "lastTradedPrice": null,
+  "listingDate": "2026-12-14",
+  "listingDayClosePrice": null,
+  "listingGainPercent": 14.21,
+  "listingPrice": 79.95,
+  "subscriptionX": 7.69,
+  "symbol": "SFABTECH"
+ },
  "shyam-dhani-industries-ipo": {
   "category": "SME",
   "gmp": 68,
@@ -5263,6 +5308,21 @@
   "listingPrice": 88,
   "subscriptionX": 1.37,
   "symbol": "544708"
+ },
+ "yogiraj-powertech-ipo": {
+  "category": "SME",
+  "gmp": 1,
+  "gmpPercent": 1.23,
+  "ipoName": "Yogiraj Powertech",
+  "issuePrice": 81,
+  "issueSizeCr": 52.73,
+  "lastTradedPrice": null,
+  "listingDate": "2026-12-14",
+  "listingDayClosePrice": null,
+  "listingGainPercent": 0,
+  "listingPrice": 81,
+  "subscriptionX": 1.75,
+  "symbol": "YOGIRAJ"
  },
  "zetwerk-ipo": {
   "category": "Mainboard",
