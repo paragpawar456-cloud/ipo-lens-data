@@ -149,6 +149,21 @@
   "subscriptionX": 77.45,
   "symbol": "ADISOFT"
  },
+ "aditya-creative-ornaments-ipo": {
+  "category": "SME",
+  "gmp": 0.5,
+  "gmpPercent": 0.47,
+  "ipoName": "Aditya Creative Ornaments",
+  "issuePrice": 106,
+  "issueSizeCr": 55.08,
+  "lastTradedPrice": null,
+  "listingDate": "2026-12-16",
+  "listingDayClosePrice": null,
+  "listingGainPercent": -0.09,
+  "listingPrice": 105.9,
+  "subscriptionX": 1.43,
+  "symbol": "ACOL"
+ },
  "admach-systems-ipo": {
   "category": "SME",
   "gmp": 11,
@@ -1063,21 +1078,6 @@
   "listingPrice": 74.4,
   "subscriptionX": 5.44,
   "symbol": "545007"
- },
- "corona-remedies-ipo": {
-  "category": "Mainboard",
-  "gmp": 342.5,
-  "gmpPercent": 32.25,
-  "ipoName": "Corona Remedies",
-  "issuePrice": 1062,
-  "issueSizeCr": 655.37,
-  "lastTradedPrice": 2441.1,
-  "listingDate": "2025-12-15",
-  "listingDayClosePrice": 1438.4,
-  "listingGainPercent": 38.42,
-  "listingPrice": 1470,
-  "subscriptionX": 144.44,
-  "symbol": "CORONA, 544644"
  },
  "crazy-snacks-ipo": {
   "category": "SME",
@@ -2129,6 +2129,21 @@
   "subscriptionX": 39.17,
   "symbol": "ICICIAMC, 544658"
  },
+ "incred-holdings-ipo": {
+  "category": "Mainboard",
+  "gmp": 0,
+  "gmpPercent": 0,
+  "ipoName": "InCred Holdings",
+  "issuePrice": 130,
+  "issueSizeCr": 1494.05,
+  "lastTradedPrice": null,
+  "listingDate": "2026-12-16",
+  "listingDayClosePrice": null,
+  "listingGainPercent": -0.15,
+  "listingPrice": 129.8,
+  "subscriptionX": 4.5,
+  "symbol": "INCRDFIN, 545063"
+ },
  "indo-mim-ipo": {
   "category": "Mainboard",
   "gmp": 184,
@@ -2293,21 +2308,6 @@
   "listingPrice": 245,
   "subscriptionX": 8.38,
   "symbol": "JNPR, 544853"
- },
- "k-v-toys-india-ipo": {
-  "category": "SME",
-  "gmp": 129,
-  "gmpPercent": 53.97,
-  "ipoName": "K. V. Toys India",
-  "issuePrice": 239,
-  "issueSizeCr": 40.15,
-  "lastTradedPrice": 210.15,
-  "listingDate": "2025-12-15",
-  "listingDayClosePrice": 336,
-  "listingGainPercent": 33.89,
-  "listingPrice": 320,
-  "subscriptionX": 352.63,
-  "symbol": "544641"
  },
  "kanishk-aluminium-india-ipo": {
   "category": "SME",
@@ -2826,9 +2826,9 @@
   "ipoName": "Mehta Hitech",
   "issuePrice": 240,
   "issueSizeCr": 153.24,
-  "lastTradedPrice": null,
+  "lastTradedPrice": 268.9,
   "listingDate": "2026-12-15",
-  "listingDayClosePrice": null,
+  "listingDayClosePrice": 268.9,
   "listingGainPercent": 12.5,
   "listingPrice": 270,
   "subscriptionX": 83.03,
@@ -2886,9 +2886,9 @@
   "ipoName": "Milestone Gears",
   "issuePrice": 222,
   "issueSizeCr": 975,
-  "lastTradedPrice": null,
+  "lastTradedPrice": 230.48,
   "listingDate": "2026-12-15",
-  "listingDayClosePrice": null,
+  "listingDayClosePrice": 230.48,
   "listingGainPercent": 2.25,
   "listingPrice": 227,
   "subscriptionX": 1.06,
@@ -3036,9 +3036,9 @@
   "ipoName": "Mother Agri Food",
   "issuePrice": 42,
   "issueSizeCr": 26.57,
-  "lastTradedPrice": null,
+  "lastTradedPrice": 47.25,
   "listingDate": "2026-12-15",
-  "listingDayClosePrice": null,
+  "listingDayClosePrice": 47.25,
   "listingGainPercent": 7.14,
   "listingPrice": 45,
   "subscriptionX": 3.79,
@@ -3599,21 +3599,6 @@
   "subscriptionX": 100.45,
   "symbol": "PRIORITY, 544899"
  },
- "prodocs-solutions-ipo": {
-  "category": "SME",
-  "gmp": 0,
-  "gmpPercent": 0,
-  "ipoName": "Prodocs Solutions",
-  "issuePrice": 138,
-  "issueSizeCr": 27.6,
-  "lastTradedPrice": 144,
-  "listingDate": "2025-12-15",
-  "listingDayClosePrice": 151.2,
-  "listingGainPercent": 4.35,
-  "listingPrice": 144,
-  "subscriptionX": 2.66,
-  "symbol": "544643"
- },
  "propshare-celestia-scheme-ipo": {
   "category": "Mainboard",
   "gmp": 0,
@@ -3853,21 +3838,6 @@
   "listingPrice": 52.5,
   "subscriptionX": 21.48,
   "symbol": "RFBL"
- },
- "riddhi-display-ipo": {
-  "category": "SME",
-  "gmp": 0,
-  "gmpPercent": 0,
-  "ipoName": "Riddhi Display Equipments",
-  "issuePrice": 100,
-  "issueSizeCr": 24.68,
-  "lastTradedPrice": 26.25,
-  "listingDate": "2025-12-15",
-  "listingDayClosePrice": 76,
-  "listingGainPercent": -20,
-  "listingPrice": 80,
-  "subscriptionX": 4.91,
-  "symbol": "544640"
  },
  "riyaasat-lifestyle-ipo": {
   "category": "SME",
@@ -5129,6 +5099,21 @@
   "subscriptionX": 35.15,
   "symbol": "544765"
  },
+ "veritas-finance-ipo": {
+  "category": "Mainboard",
+  "gmp": 0,
+  "gmpPercent": 0,
+  "ipoName": "Veritas Finance",
+  "issuePrice": 351,
+  "issueSizeCr": 1183.57,
+  "lastTradedPrice": null,
+  "listingDate": "2026-12-16",
+  "listingDayClosePrice": null,
+  "listingGainPercent": -7.41,
+  "listingPrice": 325,
+  "subscriptionX": 1.1,
+  "symbol": "VERITASFIN, 545062"
+ },
  "victory-electric-vehicles-ipo": {
   "category": "SME",
   "gmp": 0,
@@ -5233,21 +5218,6 @@
   "listingPrice": 565,
   "subscriptionX": 1.06,
   "symbol": "VIVIDEL"
- },
- "wakefit-innovations-ipo": {
-  "category": "Mainboard",
-  "gmp": 4,
-  "gmpPercent": 2.05,
-  "ipoName": "Wakefit Innovations",
-  "issuePrice": 195,
-  "issueSizeCr": 1288.89,
-  "lastTradedPrice": 137.91,
-  "listingDate": "2025-12-15",
-  "listingDayClosePrice": 192.3,
-  "listingGainPercent": 0,
-  "listingPrice": 195,
-  "subscriptionX": 2.52,
-  "symbol": "WAKEFIT, 544642"
  },
  "watrana-rentals-ipo": {
   "category": "SME",
