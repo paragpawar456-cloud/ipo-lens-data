@@ -2,7 +2,7 @@
  "version": 1,
  "source": "InvestorGain via Apify",
  "sourceUrl": "https://www.investorgain.com",
- "updatedAt": "2026-12-16T12:57:28+05:30",
+ "updatedAt": "2026-12-17T04:15:15+05:30",
  "ipos": [
   {
    "id": "transline-technologies-ipo",
@@ -26,14 +26,18 @@
    "currentPrice": null,
    "pe": null,
    "gmp": {
-    "price": 12.0,
+    "price": 7.0,
     "percent": 0.0,
-    "updatedAt": "16-Dec 12:37"
+    "updatedAt": "16-Dec 23:37"
    },
    "gmpHistory": [
     {
      "date": "2026-12-16",
      "gmp": 12.0
+    },
+    {
+     "date": "2026-12-17",
+     "gmp": 7.0
     }
    ],
    "about": null,
@@ -63,7 +67,7 @@
    "gmp": {
     "price": 0.0,
     "percent": 0.0,
-    "updatedAt": "16-Dec 12:33"
+    "updatedAt": "16-Dec 23:29"
    },
    "gmpHistory": [
     {
@@ -89,10 +93,119 @@
     {
      "date": "2026-12-16",
      "gmp": 0.0
+    },
+    {
+     "date": "2026-12-17",
+     "gmp": 0.0
     }
    ],
    "about": null,
    "detailsUrl": "https://www.investorgain.com/ipo/ndr-invit-trust-invit/2390/"
+  },
+  {
+   "id": "supreet-chemicals-ipo",
+   "name": "Supreet Chemicals",
+   "symbol": "SUPREET",
+   "type": "MAINBOARD",
+   "status": "UPCOMING",
+   "datesTba": false,
+   "logo": null,
+   "webUrl": "https://www.investorgain.com/gmp/supreet-chemicals-ipo/1882/",
+   "openDate": "2026-12-22",
+   "closeDate": "2026-12-24",
+   "allotmentDate": "2026-12-28",
+   "listingDate": "2026-12-30",
+   "priceMin": null,
+   "priceMax": null,
+   "lotSize": null,
+   "issueSizeCr": 400.0,
+   "subscriptionTotal": null,
+   "listingPrice": null,
+   "currentPrice": null,
+   "pe": null,
+   "gmp": {
+    "price": 0.0,
+    "percent": null,
+    "updatedAt": "16-Dec 14:10"
+   },
+   "gmpHistory": [
+    {
+     "date": "2026-12-17",
+     "gmp": 0.0
+    }
+   ],
+   "about": null,
+   "detailsUrl": "https://www.investorgain.com/ipo/supreet-chemicals-ipo/1882/"
+  },
+  {
+   "id": "sagar-defence-engineering-ipo",
+   "name": "Sagar Defence Engineering",
+   "symbol": "SAGAR",
+   "type": "MAINBOARD",
+   "status": "UPCOMING",
+   "datesTba": false,
+   "logo": null,
+   "webUrl": "https://www.investorgain.com/gmp/sagar-defence-engineering-ipo/2387/",
+   "openDate": "2026-12-22",
+   "closeDate": "2026-12-24",
+   "allotmentDate": "2026-12-28",
+   "listingDate": "2026-12-30",
+   "priceMin": null,
+   "priceMax": null,
+   "lotSize": null,
+   "issueSizeCr": 3409.5,
+   "subscriptionTotal": null,
+   "listingPrice": null,
+   "currentPrice": null,
+   "pe": null,
+   "gmp": {
+    "price": 27.0,
+    "percent": 0.0,
+    "updatedAt": "16-Dec 23:37"
+   },
+   "gmpHistory": [
+    {
+     "date": "2026-12-17",
+     "gmp": 27.0
+    }
+   ],
+   "about": null,
+   "detailsUrl": "https://www.investorgain.com/ipo/sagar-defence-engineering-ipo/2387/"
+  },
+  {
+   "id": "krishna-buildspace-ipo",
+   "name": "Krishna Buildspace",
+   "symbol": "KRISHNA",
+   "type": "MAINBOARD",
+   "status": "UPCOMING",
+   "datesTba": false,
+   "logo": null,
+   "webUrl": "https://www.investorgain.com/gmp/krishna-buildspace-ipo/2091/",
+   "openDate": "2026-12-22",
+   "closeDate": "2026-12-24",
+   "allotmentDate": "2026-12-28",
+   "listingDate": "2026-12-30",
+   "priceMin": null,
+   "priceMax": null,
+   "lotSize": null,
+   "issueSizeCr": null,
+   "subscriptionTotal": null,
+   "listingPrice": null,
+   "currentPrice": null,
+   "pe": null,
+   "gmp": {
+    "price": 0.0,
+    "percent": null,
+    "updatedAt": "16-Dec 14:50"
+   },
+   "gmpHistory": [
+    {
+     "date": "2026-12-17",
+     "gmp": 0.0
+    }
+   ],
+   "about": null,
+   "detailsUrl": "https://www.investorgain.com/ipo/krishna-buildspace-ipo/2091/"
   },
   {
    "id": "neptune-holidays-ipo",
@@ -114,9 +227,18 @@
    "subscriptionTotal": null,
    "listingPrice": null,
    "currentPrice": null,
-   "pe": 9.92,
-   "gmp": null,
-   "gmpHistory": [],
+   "pe": 93.51,
+   "gmp": {
+    "price": 0.0,
+    "percent": 0.0,
+    "updatedAt": "16-Dec 23:31"
+   },
+   "gmpHistory": [
+    {
+     "date": "2026-12-17",
+     "gmp": 0.0
+    }
+   ],
    "about": null,
    "detailsUrl": "https://www.investorgain.com/ipo/neptune-holidays-ipo/1629/"
   },
@@ -140,15 +262,19 @@
    "subscriptionTotal": null,
    "listingPrice": null,
    "currentPrice": null,
-   "pe": 22.36,
+   "pe": 13.76,
    "gmp": {
     "price": 0.0,
     "percent": 0.0,
-    "updatedAt": "16-Dec 12:36"
+    "updatedAt": "16-Dec 23:35"
    },
    "gmpHistory": [
     {
      "date": "2026-12-16",
+     "gmp": 0.0
+    },
+    {
+     "date": "2026-12-17",
      "gmp": 0.0
     }
    ],
@@ -179,7 +305,7 @@
    "gmp": {
     "price": 0.0,
     "percent": 0.0,
-    "updatedAt": "16-Dec 12:32"
+    "updatedAt": "16-Dec 23:36"
    },
    "gmpHistory": [
     {
@@ -192,6 +318,10 @@
     },
     {
      "date": "2026-12-16",
+     "gmp": 0.0
+    },
+    {
+     "date": "2026-12-17",
      "gmp": 0.0
     }
    ],
@@ -220,9 +350,9 @@
    "currentPrice": null,
    "pe": 40.25,
    "gmp": {
-    "price": 330.0,
-    "percent": 61.22,
-    "updatedAt": "16-Dec 12:37"
+    "price": 303.0,
+    "percent": 56.22,
+    "updatedAt": "16-Dec 23:37"
    },
    "gmpHistory": [
     {
@@ -248,6 +378,10 @@
     {
      "date": "2026-12-16",
      "gmp": 330.0
+    },
+    {
+     "date": "2026-12-17",
+     "gmp": 303.0
     }
    ],
    "about": null,
@@ -277,7 +411,7 @@
    "gmp": {
     "price": 5.0,
     "percent": 3.27,
-    "updatedAt": "16-Dec 12:37"
+    "updatedAt": "16-Dec 23:37"
    },
    "gmpHistory": [
     {
@@ -298,6 +432,10 @@
     },
     {
      "date": "2026-12-16",
+     "gmp": 5.0
+    },
+    {
+     "date": "2026-12-17",
      "gmp": 5.0
     }
    ],
@@ -328,7 +466,7 @@
    "gmp": {
     "price": 0.0,
     "percent": 0.0,
-    "updatedAt": "16-Dec 12:31"
+    "updatedAt": "16-Dec 23:35"
    },
    "gmpHistory": [
     {
@@ -349,6 +487,10 @@
     },
     {
      "date": "2026-12-16",
+     "gmp": 0.0
+    },
+    {
+     "date": "2026-12-17",
      "gmp": 0.0
     }
    ],
@@ -379,7 +521,7 @@
    "gmp": {
     "price": 0.0,
     "percent": 0.0,
-    "updatedAt": "16-Dec 12:34"
+    "updatedAt": "16-Dec 23:32"
    },
    "gmpHistory": [
     {
@@ -392,6 +534,10 @@
     },
     {
      "date": "2026-12-16",
+     "gmp": 0.0
+    },
+    {
+     "date": "2026-12-17",
      "gmp": 0.0
     }
    ],
@@ -420,9 +566,9 @@
    "currentPrice": null,
    "pe": 45.8,
    "gmp": {
-    "price": 101.0,
-    "percent": 23.76,
-    "updatedAt": "16-Dec 12:37"
+    "price": 90.0,
+    "percent": 21.18,
+    "updatedAt": "16-Dec 23:37"
    },
    "gmpHistory": [
     {
@@ -440,6 +586,10 @@
     {
      "date": "2026-12-16",
      "gmp": 101.0
+    },
+    {
+     "date": "2026-12-17",
+     "gmp": 90.0
     }
    ],
    "about": null,
@@ -469,7 +619,7 @@
    "gmp": {
     "price": 26.0,
     "percent": 3.17,
-    "updatedAt": "16-Dec 12:37"
+    "updatedAt": "16-Dec 23:37"
    },
    "gmpHistory": [
     {
@@ -495,6 +645,10 @@
     {
      "date": "2026-12-16",
      "gmp": 26.0
+    },
+    {
+     "date": "2026-12-17",
+     "gmp": 26.0
     }
    ],
    "about": null,
@@ -517,14 +671,14 @@
    "priceMax": 110.0,
    "lotSize": 136,
    "issueSizeCr": 2115.0,
-   "subscriptionTotal": 0.05,
+   "subscriptionTotal": 0.4,
    "listingPrice": null,
    "currentPrice": null,
    "pe": 13.6,
    "gmp": {
-    "price": 1.5,
-    "percent": 1.36,
-    "updatedAt": "16-Dec 12:37"
+    "price": 1.0,
+    "percent": 0.91,
+    "updatedAt": "16-Dec 23:37"
    },
    "gmpHistory": [
     {
@@ -558,6 +712,10 @@
     {
      "date": "2026-12-16",
      "gmp": 1.5
+    },
+    {
+     "date": "2026-12-17",
+     "gmp": 1.0
     }
    ],
    "about": {
@@ -584,14 +742,14 @@
    "priceMax": 72.0,
    "lotSize": 208,
    "issueSizeCr": 425.0,
-   "subscriptionTotal": 0.47,
+   "subscriptionTotal": 1.09,
    "listingPrice": null,
    "currentPrice": null,
    "pe": 17.39,
    "gmp": {
-    "price": 9.0,
-    "percent": 12.5,
-    "updatedAt": "16-Dec 12:37"
+    "price": 6.0,
+    "percent": 8.33,
+    "updatedAt": "16-Dec 23:37"
    },
    "gmpHistory": [
     {
@@ -617,6 +775,10 @@
     {
      "date": "2026-12-16",
      "gmp": 9.0
+    },
+    {
+     "date": "2026-12-17",
+     "gmp": 6.0
     }
    ],
    "about": null,
@@ -639,14 +801,14 @@
    "priceMax": 100.0,
    "lotSize": 1200,
    "issueSizeCr": 39.96,
-   "subscriptionTotal": 0.82,
+   "subscriptionTotal": 0.9,
    "listingPrice": null,
    "currentPrice": null,
    "pe": 14.18,
    "gmp": {
     "price": 0.0,
     "percent": 0.0,
-    "updatedAt": "16-Dec 12:31"
+    "updatedAt": "16-Dec 23:30"
    },
    "gmpHistory": [
     {
@@ -671,6 +833,10 @@
     },
     {
      "date": "2026-12-16",
+     "gmp": 0.0
+    },
+    {
+     "date": "2026-12-17",
      "gmp": 0.0
     }
    ],
@@ -694,14 +860,14 @@
    "priceMax": 77.0,
    "lotSize": 1600,
    "issueSizeCr": 16.18,
-   "subscriptionTotal": 2.0,
+   "subscriptionTotal": 4.68,
    "listingPrice": null,
    "currentPrice": null,
    "pe": 11.56,
    "gmp": {
     "price": 8.0,
     "percent": 10.39,
-    "updatedAt": "16-Dec 12:37"
+    "updatedAt": "16-Dec 23:37"
    },
    "gmpHistory": [
     {
@@ -726,6 +892,10 @@
     },
     {
      "date": "2026-12-16",
+     "gmp": 8.0
+    },
+    {
+     "date": "2026-12-17",
      "gmp": 8.0
     }
    ],
@@ -749,14 +919,14 @@
    "priceMax": 194.0,
    "lotSize": 600,
    "issueSizeCr": 72.75,
-   "subscriptionTotal": 0.36,
+   "subscriptionTotal": 0.43,
    "listingPrice": null,
    "currentPrice": null,
    "pe": 9.78,
    "gmp": {
     "price": 25.0,
     "percent": 12.89,
-    "updatedAt": "16-Dec 12:37"
+    "updatedAt": "16-Dec 23:37"
    },
    "gmpHistory": [
     {
@@ -785,6 +955,10 @@
     },
     {
      "date": "2026-12-16",
+     "gmp": 25.0
+    },
+    {
+     "date": "2026-12-17",
      "gmp": 25.0
     }
    ],
@@ -808,14 +982,14 @@
    "priceMax": 118.0,
    "lotSize": 1200,
    "issueSizeCr": 56.75,
-   "subscriptionTotal": 1.43,
+   "subscriptionTotal": 1.5,
    "listingPrice": null,
    "currentPrice": null,
    "pe": 9.28,
    "gmp": {
     "price": 0.0,
     "percent": 0.0,
-    "updatedAt": "16-Dec 12:37"
+    "updatedAt": "16-Dec 23:28"
    },
    "gmpHistory": [
     {
@@ -844,6 +1018,10 @@
     },
     {
      "date": "2026-12-16",
+     "gmp": 0.0
+    },
+    {
+     "date": "2026-12-17",
      "gmp": 0.0
     }
    ],
@@ -874,7 +1052,7 @@
    "gmp": {
     "price": 0.0,
     "percent": 0.0,
-    "updatedAt": "16-Dec 12:29"
+    "updatedAt": "16-Dec 23:31"
    },
    "gmpHistory": [
     {
@@ -912,6 +1090,10 @@
     {
      "date": "2026-12-16",
      "gmp": 0.0
+    },
+    {
+     "date": "2026-12-17",
+     "gmp": 0.0
     }
    ],
    "about": null,
@@ -941,7 +1123,7 @@
    "gmp": {
     "price": 1.0,
     "percent": 0.56,
-    "updatedAt": "16-Dec 12:37"
+    "updatedAt": "16-Dec 23:37"
    },
    "gmpHistory": [
     {
@@ -975,6 +1157,10 @@
     {
      "date": "2026-12-16",
      "gmp": 1.0
+    },
+    {
+     "date": "2026-12-17",
+     "gmp": 1.0
     }
    ],
    "about": null,
@@ -1002,9 +1188,9 @@
    "currentPrice": null,
    "pe": -43.94,
    "gmp": {
-    "price": 55.0,
-    "percent": 43.31,
-    "updatedAt": "16-Dec 12:37"
+    "price": 49.0,
+    "percent": 38.58,
+    "updatedAt": "16-Dec 23:37"
    },
    "gmpHistory": [
     {
@@ -1042,6 +1228,10 @@
     {
      "date": "2026-12-16",
      "gmp": 55.0
+    },
+    {
+     "date": "2026-12-17",
+     "gmp": 49.0
     }
    ],
    "about": {
@@ -1073,9 +1263,9 @@
    "currentPrice": null,
    "pe": 23.49,
    "gmp": {
-    "price": 2.0,
-    "percent": 1.12,
-    "updatedAt": "16-Dec 12:37"
+    "price": 3.0,
+    "percent": 1.68,
+    "updatedAt": "16-Dec 23:37"
    },
    "gmpHistory": [
     {
@@ -1113,6 +1303,10 @@
     {
      "date": "2026-12-16",
      "gmp": 2.0
+    },
+    {
+     "date": "2026-12-17",
+     "gmp": 3.0
     }
    ],
    "about": null,
@@ -1140,9 +1334,9 @@
    "currentPrice": null,
    "pe": 60.55,
    "gmp": {
-    "price": 101.0,
-    "percent": 23.93,
-    "updatedAt": "16-Dec 12:37"
+    "price": 114.0,
+    "percent": 27.01,
+    "updatedAt": "16-Dec 23:37"
    },
    "gmpHistory": [
     {
@@ -1180,6 +1374,10 @@
     {
      "date": "2026-12-16",
      "gmp": 101.0
+    },
+    {
+     "date": "2026-12-17",
+     "gmp": 114.0
     }
    ],
    "about": null,
@@ -1204,7 +1402,7 @@
    "issueSizeCr": 1183.57,
    "subscriptionTotal": 1.1,
    "listingPrice": 325.0,
-   "currentPrice": null,
+   "currentPrice": 312.8,
    "pe": 13.95,
    "gmp": {
     "price": 0.0,
@@ -1246,6 +1444,10 @@
     },
     {
      "date": "2026-12-16",
+     "gmp": 0.0
+    },
+    {
+     "date": "2026-12-17",
      "gmp": 0.0
     }
    ],
@@ -1314,6 +1516,10 @@
     {
      "date": "2026-12-16",
      "gmp": 1.0
+    },
+    {
+     "date": "2026-12-17",
+     "gmp": 1.0
     }
    ],
    "about": null,
@@ -1338,7 +1544,7 @@
    "issueSizeCr": 1494.05,
    "subscriptionTotal": 4.5,
    "listingPrice": 129.8,
-   "currentPrice": null,
+   "currentPrice": 141.09,
    "pe": 20.97,
    "gmp": {
     "price": 0.0,
@@ -1385,6 +1591,10 @@
     {
      "date": "2026-12-16",
      "gmp": 0.0
+    },
+    {
+     "date": "2026-12-17",
+     "gmp": 0.0
     }
    ],
    "about": null,
@@ -1409,7 +1619,7 @@
    "issueSizeCr": 55.08,
    "subscriptionTotal": 1.43,
    "listingPrice": 105.9,
-   "currentPrice": null,
+   "currentPrice": 105.8,
    "pe": 10.7,
    "gmp": {
     "price": 0.5,
@@ -1456,6 +1666,10 @@
     {
      "date": "2026-12-16",
      "gmp": 0.5
+    },
+    {
+     "date": "2026-12-17",
+     "gmp": 0.5
     }
    ],
    "about": null,
@@ -1480,7 +1694,7 @@
    "issueSizeCr": 26.57,
    "subscriptionTotal": 3.79,
    "listingPrice": 45.0,
-   "currentPrice": 47.25,
+   "currentPrice": 49.6,
    "pe": 8.7,
    "gmp": {
     "price": 0.0,
@@ -1527,6 +1741,10 @@
     {
      "date": "2026-12-16",
      "gmp": 0.0
+    },
+    {
+     "date": "2026-12-17",
+     "gmp": 0.0
     }
    ],
    "about": null,
@@ -1551,7 +1769,7 @@
    "issueSizeCr": 975.0,
    "subscriptionTotal": 1.06,
    "listingPrice": 227.0,
-   "currentPrice": 230.48,
+   "currentPrice": 222.81,
    "pe": 59.68,
    "gmp": {
     "price": 6.0,
@@ -1598,6 +1816,10 @@
     {
      "date": "2026-12-16",
      "gmp": 6.0
+    },
+    {
+     "date": "2026-12-17",
+     "gmp": 6.0
     }
    ],
    "about": null,
@@ -1622,7 +1844,7 @@
    "issueSizeCr": 153.24,
    "subscriptionTotal": 83.03,
    "listingPrice": 270.0,
-   "currentPrice": 268.9,
+   "currentPrice": 256.43,
    "pe": 35.4,
    "gmp": {
     "price": 26.0,
@@ -1672,6 +1894,10 @@
     },
     {
      "date": "2026-12-16",
+     "gmp": 26.0
+    },
+    {
+     "date": "2026-12-17",
      "gmp": 26.0
     }
    ],
@@ -1747,6 +1973,10 @@
     },
     {
      "date": "2026-12-16",
+     "gmp": 1.0
+    },
+    {
+     "date": "2026-12-17",
      "gmp": 1.0
     }
    ],
@@ -1827,6 +2057,10 @@
     {
      "date": "2026-12-16",
      "gmp": 3.0
+    },
+    {
+     "date": "2026-12-17",
+     "gmp": 3.0
     }
    ],
    "about": null,
@@ -1902,6 +2136,10 @@
     {
      "date": "2026-12-16",
      "gmp": 0.5
+    },
+    {
+     "date": "2026-12-17",
+     "gmp": 0.5
     }
    ],
    "about": null,
@@ -1976,6 +2214,10 @@
     },
     {
      "date": "2026-12-16",
+     "gmp": 0.0
+    },
+    {
+     "date": "2026-12-17",
      "gmp": 0.0
     }
    ],
@@ -2056,6 +2298,10 @@
     {
      "date": "2026-12-16",
      "gmp": 0.0
+    },
+    {
+     "date": "2026-12-17",
+     "gmp": 0.0
     }
    ],
    "about": null,
@@ -2135,6 +2381,10 @@
     {
      "date": "2026-12-16",
      "gmp": 14.0
+    },
+    {
+     "date": "2026-12-17",
+     "gmp": 14.0
     }
    ],
    "about": null,
@@ -2213,6 +2463,10 @@
     },
     {
      "date": "2026-12-16",
+     "gmp": 0.0
+    },
+    {
+     "date": "2026-12-17",
      "gmp": 0.0
     }
    ],
@@ -2332,6 +2586,10 @@
     },
     {
      "date": "2026-12-16",
+     "gmp": 12.0
+    },
+    {
+     "date": "2026-12-17",
      "gmp": 12.0
     }
    ],
