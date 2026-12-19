@@ -156,7 +156,7 @@
   "ipoName": "Aditya Creative Ornaments",
   "issuePrice": 106,
   "issueSizeCr": 55.08,
-  "lastTradedPrice": 100.55,
+  "lastTradedPrice": 97.65,
   "listingDate": "2026-12-16",
   "listingDayClosePrice": 105.8,
   "listingGainPercent": -0.09,
@@ -554,21 +554,6 @@
   "subscriptionX": 144.65,
   "symbol": "ASHUTOSH"
  },
- "ashwini-container-movers-ipo": {
-  "category": "SME",
-  "gmp": 5,
-  "gmpPercent": 3.52,
-  "ipoName": "Ashwini Container Movers",
-  "issuePrice": 142,
-  "issueSizeCr": 71,
-  "lastTradedPrice": 152.5,
-  "listingDate": "2025-12-19",
-  "listingDayClosePrice": 140.1,
-  "listingGainPercent": 3.52,
-  "listingPrice": 147,
-  "subscriptionX": 1.7,
-  "symbol": "ASHWINI"
- },
  "asset-reconstruction-ipo": {
   "category": "Mainboard",
   "gmp": 12,
@@ -598,6 +583,21 @@
   "listingPrice": 69,
   "subscriptionX": 10.74,
   "symbol": "544812"
+ },
+ "atomberg-technologies-ipo": {
+  "category": "Mainboard",
+  "gmp": null,
+  "gmpPercent": null,
+  "ipoName": "Atomberg Technologies",
+  "issuePrice": 127,
+  "issueSizeCr": 1329.36,
+  "lastTradedPrice": 178.07,
+  "listingDate": "2026-12-18",
+  "listingDayClosePrice": 178.07,
+  "listingGainPercent": 30.71,
+  "listingPrice": 166,
+  "subscriptionX": 132.64,
+  "symbol": "ATOMBERG, 545070"
  },
  "augmont-enterprises-ipo": {
   "category": "Mainboard",
@@ -1484,21 +1484,6 @@
   "subscriptionX": 294.22,
   "symbol": "544979"
  },
- "exim-routes-ipo": {
-  "category": "SME",
-  "gmp": 32,
-  "gmpPercent": 36.36,
-  "ipoName": "Exim Routes",
-  "issuePrice": 88,
-  "issueSizeCr": 43.73,
-  "lastTradedPrice": 71.7,
-  "listingDate": "2025-12-19",
-  "listingDayClosePrice": 115.5,
-  "listingGainPercent": 25,
-  "listingPrice": 110,
-  "subscriptionX": 15.23,
-  "symbol": "EXIMROUTES"
- },
  "farm-peace-ipo": {
   "category": "SME",
   "gmp": 59,
@@ -1753,6 +1738,21 @@
   "listingPrice": 59.75,
   "subscriptionX": 840.74,
   "symbol": "544759"
+ },
+ "govindah-nutrition-ipo": {
+  "category": "SME",
+  "gmp": null,
+  "gmpPercent": null,
+  "ipoName": "Govindah Nutrition",
+  "issuePrice": 178,
+  "issueSizeCr": 72.08,
+  "lastTradedPrice": 135.3,
+  "listingDate": "2026-12-18",
+  "listingDayClosePrice": 135.3,
+  "listingGainPercent": -20,
+  "listingPrice": 142.4,
+  "subscriptionX": 2.18,
+  "symbol": "545068"
  },
  "gre-renew-enertech-ipo": {
   "category": "SME",
@@ -2069,21 +2069,6 @@
   "subscriptionX": 6.65,
   "symbol": "544848"
  },
- "hrs-aluglaze-ipo": {
-  "category": "SME",
-  "gmp": 22,
-  "gmpPercent": 22.92,
-  "ipoName": "HRS Aluglaze",
-  "issuePrice": 96,
-  "issueSizeCr": 50.92,
-  "lastTradedPrice": 248.4,
-  "listingDate": "2025-12-18",
-  "listingDayClosePrice": 132.3,
-  "listingGainPercent": 31.25,
-  "listingPrice": 126,
-  "subscriptionX": 44.83,
-  "symbol": "544656"
- },
  "hy-tech-engineers-ipo": {
   "category": "Mainboard",
   "gmp": 39,
@@ -2113,21 +2098,6 @@
   "listingPrice": 166,
   "subscriptionX": 420.09,
   "symbol": "ICELCO"
- },
- "icici-prudential-amc-ipo": {
-  "category": "Mainboard",
-  "gmp": 460,
-  "gmpPercent": 21.25,
-  "ipoName": "ICICI Prudential AMC",
-  "issuePrice": 2165,
-  "issueSizeCr": 10602.65,
-  "lastTradedPrice": 2935.8,
-  "listingDate": "2025-12-19",
-  "listingDayClosePrice": 2586.7,
-  "listingGainPercent": 20.09,
-  "listingPrice": 2600,
-  "subscriptionX": 39.17,
-  "symbol": "ICICIAMC, 544658"
  },
  "incred-holdings-ipo": {
   "category": "Mainboard",
@@ -2496,7 +2466,7 @@
   "ipoName": "Lalbaba Engineering",
   "issuePrice": 422,
   "issueSizeCr": 967,
-  "lastTradedPrice": 539.75,
+  "lastTradedPrice": 509.15,
   "listingDate": "2026-12-17",
   "listingDayClosePrice": 540.85,
   "listingGainPercent": 25.6,
@@ -3314,20 +3284,20 @@
   "subscriptionX": 97.28,
   "symbol": "ORIENTCABL, 544960"
  },
- "pajson-agro-india-ipo": {
-  "category": "SME",
-  "gmp": 6,
-  "gmpPercent": 5.08,
-  "ipoName": "Pajson Agro India",
-  "issuePrice": 118,
-  "issueSizeCr": 74.45,
-  "lastTradedPrice": 329.45,
-  "listingDate": "2025-12-18",
-  "listingDayClosePrice": 130.2,
-  "listingGainPercent": 5.08,
-  "listingPrice": 124,
-  "subscriptionX": 6.5,
-  "symbol": "544657"
+ "oyo-ipo": {
+  "category": "Mainboard",
+  "gmp": null,
+  "gmpPercent": null,
+  "ipoName": "OYO",
+  "issuePrice": 13,
+  "issueSizeCr": 3350,
+  "lastTradedPrice": 14.68,
+  "listingDate": "2026-12-18",
+  "listingDayClosePrice": 14.72,
+  "listingGainPercent": 3.85,
+  "listingPrice": 13.5,
+  "subscriptionX": 1.89,
+  "symbol": "PRISMOYO, 545069"
  },
  "paluck-technologies-ipo": {
   "category": "SME",
@@ -4431,7 +4401,7 @@
   "ipoName": "Social Worth Technologies",
   "issuePrice": 179,
   "issueSizeCr": 1418.39,
-  "lastTradedPrice": 193.24,
+  "lastTradedPrice": 191.24,
   "listingDate": "2026-12-17",
   "listingDayClosePrice": 193.24,
   "listingGainPercent": -0.59,
@@ -4558,21 +4528,6 @@
   "listingPrice": 624,
   "subscriptionX": 107.41,
   "symbol": "SSRETAIL, 544934"
- },
- "stanbik-agro-ipo": {
-  "category": "SME",
-  "gmp": 0,
-  "gmpPercent": 0,
-  "ipoName": "Stanbik Agro",
-  "issuePrice": 30,
-  "issueSizeCr": 12.28,
-  "lastTradedPrice": 22.01,
-  "listingDate": "2025-12-19",
-  "listingDayClosePrice": 33.33,
-  "listingGainPercent": 5.83,
-  "listingPrice": 31.75,
-  "subscriptionX": 1.49,
-  "symbol": "544659"
  },
  "steamhouse-india-ipo": {
   "category": "Mainboard",
