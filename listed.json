@@ -299,6 +299,21 @@
   "subscriptionX": 1.4,
   "symbol": "ALPINETEX, 544825"
  },
+ "alps-digital-devices-ipo": {
+  "category": "SME",
+  "gmp": null,
+  "gmpPercent": null,
+  "ipoName": "Alps Digital Devices",
+  "issuePrice": 118,
+  "issueSizeCr": 56.75,
+  "lastTradedPrice": 123.9,
+  "listingDate": "2026-12-22",
+  "listingDayClosePrice": 123.9,
+  "listingGainPercent": 0,
+  "listingPrice": 118,
+  "subscriptionX": 21.92,
+  "symbol": "ADD"
+ },
  "amagi-media-labs-ipo": {
   "category": "Mainboard",
   "gmp": -1,
@@ -591,7 +606,7 @@
   "ipoName": "Atomberg Technologies",
   "issuePrice": 127,
   "issueSizeCr": 1329.36,
-  "lastTradedPrice": 171.31,
+  "lastTradedPrice": 168.42,
   "listingDate": "2026-12-18",
   "listingDayClosePrice": 178.07,
   "listingGainPercent": 30.71,
@@ -1153,6 +1168,21 @@
   "listingPrice": 81.6,
   "subscriptionX": 1.97,
   "symbol": "544667"
+ },
+ "dasra-healthcare-ipo": {
+  "category": "SME",
+  "gmp": null,
+  "gmpPercent": null,
+  "ipoName": "Dasra Healthcare",
+  "issuePrice": 194,
+  "issueSizeCr": 72.75,
+  "lastTradedPrice": 171,
+  "listingDate": "2026-12-22",
+  "listingDayClosePrice": 171,
+  "listingGainPercent": -7.22,
+  "listingPrice": 180,
+  "subscriptionX": 2.12,
+  "symbol": "DASRA"
  },
  "deepa-jewellers-ipo": {
   "category": "Mainboard",
@@ -1746,7 +1776,7 @@
   "ipoName": "Govindah Nutrition",
   "issuePrice": 178,
   "issueSizeCr": 72.08,
-  "lastTradedPrice": 128.55,
+  "lastTradedPrice": 122.15,
   "listingDate": "2026-12-18",
   "listingDayClosePrice": 135.3,
   "listingGainPercent": -20,
@@ -2849,6 +2879,21 @@
   "subscriptionX": 315.36,
   "symbol": "544773"
  },
+ "meta-tech-ventures-ipo": {
+  "category": "SME",
+  "gmp": null,
+  "gmpPercent": null,
+  "ipoName": "Meta Tech Ventures",
+  "issuePrice": 77,
+  "issueSizeCr": 16.18,
+  "lastTradedPrice": 64.59,
+  "listingDate": "2026-12-22",
+  "listingDayClosePrice": 64.59,
+  "listingGainPercent": -20,
+  "listingPrice": 61.6,
+  "subscriptionX": 64.52,
+  "symbol": "545071"
+ },
  "metalic-technoforge-ipo": {
   "category": "SME",
   "gmp": 6,
@@ -3088,21 +3133,6 @@
   "listingPrice": 495,
   "subscriptionX": 1.18,
   "symbol": "544680"
- },
- "neptune-logitek-ipo": {
-  "category": "SME",
-  "gmp": 0,
-  "gmpPercent": 0,
-  "ipoName": "Neptune Logitek",
-  "issuePrice": 126,
-  "issueSizeCr": 46.62,
-  "lastTradedPrice": 29.01,
-  "listingDate": "2025-12-22",
-  "listingDayClosePrice": 95.8,
-  "listingGainPercent": -20,
-  "listingPrice": 100.8,
-  "subscriptionX": 1.61,
-  "symbol": "544663"
  },
  "nfp-sampoorna-foods-ipo": {
   "category": "SME",
@@ -3358,6 +3388,21 @@
   "listingPrice": 72.3,
   "subscriptionX": 2.54,
   "symbol": "PAPADMALJI"
+ },
+ "paptech-corp-ipo": {
+  "category": "SME",
+  "gmp": null,
+  "gmpPercent": null,
+  "ipoName": "Paptech Corp",
+  "issuePrice": 100,
+  "issueSizeCr": 39.96,
+  "lastTradedPrice": 100.57,
+  "listingDate": "2026-12-22",
+  "listingDayClosePrice": 100.57,
+  "listingGainPercent": 0.08,
+  "listingPrice": 100.08,
+  "subscriptionX": 1.14,
+  "symbol": "545072"
  },
  "paramount-syntex-ipo": {
   "category": "SME",
