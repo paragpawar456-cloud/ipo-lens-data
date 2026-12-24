@@ -479,6 +479,21 @@
   "subscriptionX": 50.63,
   "symbol": "544671"
  },
+ "appl-containers-ipo": {
+  "category": "Mainboard",
+  "gmp": null,
+  "gmpPercent": null,
+  "ipoName": "Appl Containers",
+  "issuePrice": 819,
+  "issueSizeCr": 306.72,
+  "lastTradedPrice": 974,
+  "listingDate": "2026-12-24",
+  "listingDayClosePrice": 974,
+  "listingGainPercent": 3.79,
+  "listingPrice": 850,
+  "subscriptionX": 8.55,
+  "symbol": "APPLCONTNR, 545080"
+ },
  "apsis-aerocom-ipo": {
   "category": "SME",
   "gmp": 26,
@@ -913,6 +928,21 @@
   "listingPrice": 500.25,
   "subscriptionX": 154.66,
   "symbol": "CMLL, 544833"
+ },
+ "carlsberg-india-ipo": {
+  "category": "Mainboard",
+  "gmp": null,
+  "gmpPercent": null,
+  "ipoName": "Carlsberg India",
+  "issuePrice": 425,
+  "issueSizeCr": 3672.8,
+  "lastTradedPrice": 503.8,
+  "listingDate": "2026-12-24",
+  "listingDayClosePrice": 503.8,
+  "listingGainPercent": 19.76,
+  "listingPrice": 509,
+  "subscriptionX": 64.75,
+  "symbol": "CARLINDIA, 545083"
  },
  "carver-roboweld-ipo": {
   "category": "SME",
@@ -1739,21 +1769,6 @@
   "subscriptionX": 81.65,
   "symbol": "GLASSWALL, 544913"
  },
- "global-ocean-logistics-ipo": {
-  "category": "SME",
-  "gmp": 0,
-  "gmpPercent": 0,
-  "ipoName": "Global Ocean Logistics",
-  "issuePrice": 78,
-  "issueSizeCr": 30.41,
-  "lastTradedPrice": 107.55,
-  "listingDate": "2025-12-24",
-  "listingDayClosePrice": 79.29,
-  "listingGainPercent": 1.54,
-  "listingPrice": 79.2,
-  "subscriptionX": 13.64,
-  "symbol": "544665"
- },
  "goldline-pharmaceutical-ipo": {
   "category": "SME",
   "gmp": 15,
@@ -1949,6 +1964,21 @@
   "subscriptionX": 1.12,
   "symbol": "544769"
  },
+ "harit-industries-ipo": {
+  "category": "SME",
+  "gmp": null,
+  "gmpPercent": null,
+  "ipoName": "Harit Industries",
+  "issuePrice": 120,
+  "issueSizeCr": 70,
+  "lastTradedPrice": 109.5,
+  "listingDate": "2026-12-24",
+  "listingDayClosePrice": 109.5,
+  "listingGainPercent": -5,
+  "listingPrice": 114,
+  "subscriptionX": 4.39,
+  "symbol": "HARITIND"
+ },
  "hd-fire-protect-ipo": {
   "category": "Mainboard",
   "gmp": 70,
@@ -2083,6 +2113,21 @@
   "listingPrice": 151,
   "subscriptionX": 304.11,
   "symbol": "544794"
+ },
+ "hotel-polo-towers-ipo": {
+  "category": "Mainboard",
+  "gmp": null,
+  "gmpPercent": null,
+  "ipoName": "Hotel Polo Towers",
+  "issuePrice": 268,
+  "issueSizeCr": 418,
+  "lastTradedPrice": 242,
+  "listingDate": "2026-12-24",
+  "listingDayClosePrice": 242.15,
+  "listingGainPercent": -10.45,
+  "listingPrice": 240,
+  "subscriptionX": 1.12,
+  "symbol": "HOTELPOLO, 545079"
  },
  "hr-hygiene-products-ipo": {
   "category": "SME",
@@ -2758,21 +2803,6 @@
   "listingPrice": 330,
   "subscriptionX": 1.42,
   "symbol": "MPIMANIPAL, 544916"
- },
- "marc-technocrats-ipo": {
-  "category": "SME",
-  "gmp": -2,
-  "gmpPercent": -2.15,
-  "ipoName": "MARC Technocrats",
-  "issuePrice": 93,
-  "issueSizeCr": 42.59,
-  "lastTradedPrice": 143,
-  "listingDate": "2025-12-24",
-  "listingDayClosePrice": 70.7,
-  "listingGainPercent": -20,
-  "listingPrice": 74.4,
-  "subscriptionX": 9.87,
-  "symbol": "MARC"
  },
  "marushika-technology-ipo": {
   "category": "SME",
@@ -4671,7 +4701,7 @@
   "ipoName": "Svatantra Microfin",
   "issuePrice": 110,
   "issueSizeCr": 2115,
-  "lastTradedPrice": 112.45,
+  "lastTradedPrice": 112.06,
   "listingDate": "2026-12-23",
   "listingDayClosePrice": 112.5,
   "listingGainPercent": 1.82,
@@ -4903,6 +4933,21 @@
   "listingPrice": 132.8,
   "subscriptionX": 2.36,
   "symbol": "544779"
+ },
+ "ujin-pharma-ipo": {
+  "category": "Mainboard",
+  "gmp": null,
+  "gmpPercent": null,
+  "ipoName": "Ujin Pharma",
+  "issuePrice": 153,
+  "issueSizeCr": 293.02,
+  "lastTradedPrice": 166.86,
+  "listingDate": "2026-12-24",
+  "listingDayClosePrice": 166.86,
+  "listingGainPercent": 8.5,
+  "listingPrice": 166,
+  "subscriptionX": 9.69,
+  "symbol": "UJINPHARMA, 545081"
  },
  "unitec-fibres-ipo": {
   "category": "SME",
